@@ -163,6 +163,57 @@ export default function HomePage() {
       </section>
 
       {/* Testimonials Section */}
+      <section className="py-32 px-6 bg-surface">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-16">
+            <h2 className="font-headline text-4xl text-on-background">Kind Words</h2>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+            {/* Testimonial 1 — Sarah J. */}
+            <div className="flex flex-col gap-6">
+              <div className="text-tertiary">
+                <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>format_quote</span>
+              </div>
+              <p className="font-body italic text-on-surface-variant leading-relaxed">&ldquo;The level of care I received at Grounded Sanctuary changed my perspective on psychiatry. I felt like a human being, not just a list of symptoms.&rdquo;</p>
+              <div className="flex items-center gap-4 pt-4 border-t border-outline-variant/20">
+                <div className="w-10 h-10 rounded-full bg-secondary-container"></div>
+                <div>
+                  <p className="text-xs font-bold text-on-surface">Sarah J.</p>
+                  <p className="text-[10px] text-on-surface-variant uppercase tracking-tighter">Patient since 2022</p>
+                </div>
+              </div>
+            </div>
+            {/* Testimonial 2 — Mark T. */}
+            <div className="flex flex-col gap-6">
+              <div className="text-primary">
+                <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>format_quote</span>
+              </div>
+              <p className="font-body italic text-on-surface-variant leading-relaxed">&ldquo;Practical, empathetic, and clinical expertise that I haven&rsquo;t found anywhere else. The environment itself is incredibly healing.&rdquo;</p>
+              <div className="flex items-center gap-4 pt-4 border-t border-outline-variant/20">
+                <div className="w-10 h-10 rounded-full bg-primary-fixed"></div>
+                <div>
+                  <p className="text-xs font-bold text-on-surface">Mark T.</p>
+                  <p className="text-[10px] text-on-surface-variant uppercase tracking-tighter">Patient since 2023</p>
+                </div>
+              </div>
+            </div>
+            {/* Testimonial 3 — Elena R. */}
+            <div className="flex flex-col gap-6">
+              <div className="text-on-secondary-fixed-variant">
+                <span className="material-symbols-outlined" style={{ fontVariationSettings: "'FILL' 1" }}>format_quote</span>
+              </div>
+              <p className="font-body italic text-on-surface-variant leading-relaxed">&ldquo;Medication management with heart. I feel supported in my choices and informed about every step of my treatment plan.&rdquo;</p>
+              <div className="flex items-center gap-4 pt-4 border-t border-outline-variant/20">
+                <div className="w-10 h-10 rounded-full bg-tertiary-fixed"></div>
+                <div>
+                  <p className="text-xs font-bold text-on-surface">Elena R.</p>
+                  <p className="text-[10px] text-on-surface-variant uppercase tracking-tighter">Patient since 2021</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
   )
 }
