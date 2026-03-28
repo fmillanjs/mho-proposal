@@ -1,0 +1,143 @@
+# Requirements: MHO Proposal Website
+
+**Defined:** 2026-03-28
+**Core Value:** A polished, live demo that proves we can deliver exactly what the client described
+
+## v1 Requirements
+
+### Project Setup
+
+- [ ] **SETUP-01**: Next.js project initialized with App Router and Tailwind CSS
+- [ ] **SETUP-02**: Tailwind config includes full MD3 color palette from screen-examples
+- [ ] **SETUP-03**: Google Fonts loaded (Noto Serif + Manrope)
+- [ ] **SETUP-04**: Material Symbols Outlined icons integrated
+- [ ] **SETUP-05**: GitHub repo created (mho-proposal) and code pushed
+- [ ] **SETUP-06**: Vercel deployment configured and live
+
+### Layout & Navigation
+
+- [ ] **NAV-01**: Shared glass-effect sticky navigation bar across all pages
+- [ ] **NAV-02**: Navigation links route between all 5 pages (Home, About, Services, Resources, Contact)
+- [ ] **NAV-03**: "Book Consultation" CTA button in nav (links to Contact page)
+- [ ] **NAV-04**: Shared footer with contact details, office hours, location, and social links
+- [ ] **NAV-05**: Mobile-responsive navigation (hamburger menu or equivalent)
+- [ ] **NAV-06**: Active page indicator in navigation
+
+### Home Page
+
+- [ ] **HOME-01**: Hero section with headline, tagline, and dual CTA buttons
+- [ ] **HOME-02**: Hero image with decorative blur element
+- [ ] **HOME-03**: Philosophy section with quote, feature cards, and "Sanctuary Promise" block
+- [ ] **HOME-04**: Services bento grid with 4 service cards (varying sizes)
+- [ ] **HOME-05**: Testimonials section with 3 patient quotes
+- [ ] **HOME-06**: All sections match screen-examples/home.html layout and styling
+
+### About Page
+
+- [ ] **ABOUT-01**: Mission and vision content section
+- [ ] **ABOUT-02**: Provider/team story section
+- [ ] **ABOUT-03**: Practice values or approach section
+- [ ] **ABOUT-04**: Page layout matches screen-examples/about.html
+
+### Services Page
+
+- [ ] **SERV-01**: Clear breakdown of service offerings (Psychiatric Evaluations, Medication Management, Therapy & Coaching, Holistic Add-ons)
+- [ ] **SERV-02**: Individual service detail sections
+- [ ] **SERV-03**: Page layout matches screen-examples/services.html
+
+### Resources Page
+
+- [ ] **RES-01**: FAQ section with expandable questions
+- [ ] **RES-02**: Blog/articles placeholder section
+- [ ] **RES-03**: Crisis resources link (988 Lifeline)
+- [ ] **RES-04**: Page layout matches screen-examples/resources.html
+
+### Contact Page
+
+- [ ] **CONT-01**: Visual contact/inquiry form (name, email, phone, message, service interest)
+- [ ] **CONT-02**: Office location and contact information displayed
+- [ ] **CONT-03**: Office hours displayed
+- [ ] **CONT-04**: Page layout matches screen-examples/contact.html
+
+### Design System
+
+- [ ] **DESIGN-01**: Warm cream background (#fcf9f4) applied globally
+- [ ] **DESIGN-02**: Earthy color palette (sage green primary, warm brown secondary, clay tertiary) — no purple
+- [ ] **DESIGN-03**: Typography hierarchy (Noto Serif for headlines, Manrope for body)
+- [ ] **DESIGN-04**: Responsive design works on mobile, tablet, and desktop
+- [ ] **DESIGN-05**: Smooth page transitions and hover effects
+- [ ] **DESIGN-06**: Placeholder images from external URLs (Google hosted images from examples)
+
+## v2 Requirements
+
+### Functionality
+
+- **FUNC-01**: Contact form actually submits (Formspree or similar)
+- **FUNC-02**: Blog/resources CMS integration
+- **FUNC-03**: HIPAA-conscious intake form flow
+- **FUNC-04**: SEO metadata and Open Graph tags
+- **FUNC-05**: Accessibility audit and WCAG compliance
+
+## Out of Scope
+
+| Feature | Reason |
+|---------|--------|
+| Backend/API | Visual demo only, no server-side logic needed |
+| Authentication | Not relevant for a practice website proposal |
+| Real patient data | Placeholder content throughout |
+| Payment processing | Not part of initial website scope |
+| Custom domain | Vercel preview URL sufficient for proposal |
+| Dark mode | Not mentioned in client requirements |
+
+## Traceability
+
+| Requirement | Phase | Status |
+|-------------|-------|--------|
+| SETUP-01 | Phase 1 | Pending |
+| SETUP-02 | Phase 1 | Pending |
+| SETUP-03 | Phase 1 | Pending |
+| SETUP-04 | Phase 1 | Pending |
+| SETUP-05 | Phase 1 | Pending |
+| SETUP-06 | Phase 1 | Pending |
+| NAV-01 | Phase 2 | Pending |
+| NAV-02 | Phase 2 | Pending |
+| NAV-03 | Phase 2 | Pending |
+| NAV-04 | Phase 2 | Pending |
+| NAV-05 | Phase 2 | Pending |
+| NAV-06 | Phase 2 | Pending |
+| HOME-01 | Phase 3 | Pending |
+| HOME-02 | Phase 3 | Pending |
+| HOME-03 | Phase 3 | Pending |
+| HOME-04 | Phase 3 | Pending |
+| HOME-05 | Phase 3 | Pending |
+| HOME-06 | Phase 3 | Pending |
+| ABOUT-01 | Phase 4 | Pending |
+| ABOUT-02 | Phase 4 | Pending |
+| ABOUT-03 | Phase 4 | Pending |
+| ABOUT-04 | Phase 4 | Pending |
+| SERV-01 | Phase 4 | Pending |
+| SERV-02 | Phase 4 | Pending |
+| SERV-03 | Phase 4 | Pending |
+| RES-01 | Phase 5 | Pending |
+| RES-02 | Phase 5 | Pending |
+| RES-03 | Phase 5 | Pending |
+| RES-04 | Phase 5 | Pending |
+| CONT-01 | Phase 5 | Pending |
+| CONT-02 | Phase 5 | Pending |
+| CONT-03 | Phase 5 | Pending |
+| CONT-04 | Phase 5 | Pending |
+| DESIGN-01 | Phase 1 | Pending |
+| DESIGN-02 | Phase 1 | Pending |
+| DESIGN-03 | Phase 1 | Pending |
+| DESIGN-04 | Phase 3 | Pending |
+| DESIGN-05 | Phase 3 | Pending |
+| DESIGN-06 | Phase 3 | Pending |
+
+**Coverage:**
+- v1 requirements: 34 total
+- Mapped to phases: 34
+- Unmapped: 0
+
+---
+*Requirements defined: 2026-03-28*
+*Last updated: 2026-03-28 after initial definition*
