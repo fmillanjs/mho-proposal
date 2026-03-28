@@ -12,7 +12,13 @@ A polished, live demo that proves we can deliver exactly what the client describ
 
 ### Validated
 
-(None yet — ship to validate)
+- Next.js project initialized with App Router — Phase 1
+- Tailwind v4 design system with full MD3 color palette — Phase 1
+- Google Fonts loaded (Noto Serif + Manrope) via next/font — Phase 1
+- Material Symbols Outlined icons integrated — Phase 1
+- Warm cream background (#fcf9f4) applied globally — Phase 1
+- Earthy color palette (no purple) codified — Phase 1
+- Typography hierarchy (Noto Serif headlines, Manrope body) — Phase 1
 
 ### Active
 
@@ -83,4 +89,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-03-28 after initialization*
+*Last updated: 2026-03-28 after Phase 1 completion*
