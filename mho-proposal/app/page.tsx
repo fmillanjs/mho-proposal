@@ -103,6 +103,66 @@ export default function HomePage() {
       </section>
 
       {/* Services Section */}
+      <section className="py-32 px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-20">
+            <h2 className="font-headline text-4xl text-on-background mb-4">Summary of Services</h2>
+            <p className="text-on-surface-variant max-w-xl mx-auto">Comprehensive mental healthcare tailored to your unique rhythm and life stage.</p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px]">
+            {/* Card 1 — Psychiatric Evaluations (8-col) */}
+            <div className="md:col-span-8 bg-surface-container-high rounded-3xl p-10 flex flex-col justify-between overflow-hidden relative">
+              <div>
+                <span className="material-symbols-outlined text-primary text-5xl mb-6">psychology</span>
+                <h3 className="font-headline text-3xl mb-4">Psychiatric Evaluations</h3>
+                <p className="max-w-md text-on-surface-variant">In-depth diagnostic assessments that look beyond symptoms to understand the root causes of your mental well-being.</p>
+              </div>
+              <div className="flex justify-between items-end mt-12">
+                <button className="text-primary font-bold flex items-center gap-2 hover:gap-4 transition-all">
+                  Learn More <span className="material-symbols-outlined">arrow_forward</span>
+                </button>
+                <div className="w-32 h-32 bg-primary/10 rounded-full blur-2xl absolute -right-10 -bottom-10"></div>
+              </div>
+            </div>
+            {/* Card 2 — Medication Management (4-col) */}
+            <div className="md:col-span-4 bg-secondary-container rounded-3xl p-10 flex flex-col justify-between">
+              <div>
+                <span className="material-symbols-outlined text-secondary text-5xl mb-6">medication</span>
+                <h3 className="font-headline text-2xl mb-4">Medication Management</h3>
+                <p className="text-on-secondary-container opacity-80 text-sm">Targeted pharmacological support with a focus on conservative and mindful prescribing.</p>
+              </div>
+              <button className="bg-surface text-on-surface px-6 py-3 rounded-full text-xs font-bold w-fit mt-8">View Details</button>
+            </div>
+            {/* Card 3 — Therapy & Coaching (4-col) */}
+            <div className="md:col-span-4 bg-tertiary-container rounded-3xl p-10 flex flex-col justify-between text-on-tertiary-container">
+              <div>
+                <span className="material-symbols-outlined text-tertiary-fixed text-5xl mb-6">forum</span>
+                <h3 className="font-headline text-2xl mb-4">Therapy &amp; Coaching</h3>
+                <p className="opacity-80 text-sm">Integrated psychotherapy sessions to help you develop tools for sustainable growth and emotional agility.</p>
+              </div>
+              <span className="text-xs tracking-widest uppercase font-bold">Individual &amp; Couples</span>
+            </div>
+            {/* Card 4 — Holistic Add-ons (8-col) */}
+            <div className="md:col-span-8 bg-surface-container-highest rounded-3xl p-10 flex items-center gap-10">
+              <div className="hidden sm:block w-48 h-full rounded-2xl overflow-hidden">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEsP5CupXUr7vfaG6IZSjOJbPl85gCf55EA8BDUY9K35vxuMRcHH6zw22LqlfCrw-RXz6dc4htAt_fzx_GsJuqtfr8nHdKtDbcu-CW2pDcKhHBdq4HjCLi4pC2aILoPEHoAV2Uql1wXrJQoKAjOcBJeGZuBM8Ws2PNbvJJ8KScc5lbEr65HthGjfLn4K-j_Q03KTRzYUJ64t1RUacZScqEdPv7C8x1V-Rl8iO_d8KyugR_VAcDwUDv8akyzQjkiALwHXLB4VqBTIY" alt="Person meditating in a quiet room" className="w-full h-full object-cover" />
+              </div>
+              <div>
+                <h3 className="font-headline text-2xl mb-3">Holistic Add-ons</h3>
+                <p className="text-on-surface-variant text-sm mb-6">Wellness workshops, mindfulness coaching, and nutritional psychiatry consultations to support your whole self.</p>
+                <div className="flex flex-wrap gap-2">
+                  <span className="px-3 py-1 bg-surface-container rounded-full text-[10px] font-bold">MINDFULNESS</span>
+                  <span className="px-3 py-1 bg-surface-container rounded-full text-[10px] font-bold">NUTRITION</span>
+                  <span className="px-3 py-1 bg-surface-container rounded-full text-[10px] font-bold">SLEEP HYGIENE</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials Section */}
     </main>
   )
 }
