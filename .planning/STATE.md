@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 05-02-PLAN.md
-last_updated: "2026-03-28T16:47:58.469Z"
+stopped_at: Completed 05-01-PLAN.md — Resources page
+last_updated: "2026-03-28T16:49:14.127Z"
 last_activity: 2026-03-28
 progress:
   total_phases: 5
   completed_phases: 4
   total_plans: 9
-  completed_plans: 7
+  completed_plans: 8
   percent: 0
 ---
 
@@ -26,7 +26,7 @@ See: .planning/PROJECT.md (updated 2026-03-28)
 ## Current Position
 
 Phase: 05 (resources-contact-deploy) — EXECUTING
-Plan: 2 of 3
+Plan: 3 of 3
 Status: Ready to execute
 Last activity: 2026-03-28
 
@@ -59,6 +59,7 @@ Progress: [░░░░░░░░░░] 0%
 | Phase 04-inner-pages P02 | 2 minutes | 2 tasks | 1 files |
 | Phase 04-inner-pages P01 | 4 minutes | 2 tasks | 1 files |
 | Phase 05-resources-contact-deploy P02 | 5min | 1 tasks | 1 files |
+| Phase 05-resources-contact-deploy P01 | 8 minutes | 2 tasks | 2 files |
 
 ## Accumulated Context
 
@@ -87,6 +88,9 @@ Recent decisions affecting current work:
 - [Phase 04-inner-pages]: Inline style for asymmetric border-radius (1rem 1rem 1rem 0) on provider photo cards — no Tailwind utility available for partial radius
 - [Phase 05-resources-contact-deploy]: type=button on submit prevents form submission — visual demo only, no backend
 - [Phase 05-resources-contact-deploy]: No 'use client' directive on Contact page — pure server component, zero client bundle cost
+- [Phase 05-resources-contact-deploy]: Resources h1 uses Manrope font-bold (no font-headline) per UI-SPEC
+- [Phase 05-resources-contact-deploy]: FaqAccordion extracted as client component to keep page.tsx as pure server component
+- [Phase 05-resources-contact-deploy]: Plain img tags for bento card images — avoids next/image domain allowlist for Google-hosted URLs
 
 ### Pending Todos
 
@@ -98,6 +102,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-28T16:47:58.467Z
-Stopped at: Completed 05-02-PLAN.md
+Last session: 2026-03-28T16:49:14.125Z
+Stopped at: Completed 05-01-PLAN.md — Resources page
 Resume file: None

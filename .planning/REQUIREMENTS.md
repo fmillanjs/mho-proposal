@@ -47,10 +47,10 @@
 
 ### Resources Page
 
-- [ ] **RES-01**: FAQ section with expandable questions
-- [ ] **RES-02**: Blog/articles placeholder section
-- [ ] **RES-03**: Crisis resources link (988 Lifeline)
-- [ ] **RES-04**: Page layout matches screen-examples/resources.html
+- [x] **RES-01**: FAQ section with expandable questions
+- [x] **RES-02**: Blog/articles placeholder section
+- [x] **RES-03**: Crisis resources link (988 Lifeline)
+- [x] **RES-04**: Page layout matches screen-examples/resources.html
 
 ### Contact Page
 
@@ -118,10 +118,10 @@
 | SERV-01 | Phase 4 | Complete |
 | SERV-02 | Phase 4 | Complete |
 | SERV-03 | Phase 4 | Complete |
-| RES-01 | Phase 5 | Pending |
-| RES-02 | Phase 5 | Pending |
-| RES-03 | Phase 5 | Pending |
-| RES-04 | Phase 5 | Pending |
+| RES-01 | Phase 5 | Complete |
+| RES-02 | Phase 5 | Complete |
+| RES-03 | Phase 5 | Complete |
+| RES-04 | Phase 5 | Complete |
 | CONT-01 | Phase 5 | Complete |
 | CONT-02 | Phase 5 | Complete |
 | CONT-03 | Phase 5 | Complete |
