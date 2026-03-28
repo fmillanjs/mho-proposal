@@ -25,7 +25,7 @@ created: 2026-03-28
 | Component library | none (custom Tailwind components) | Phase 1 UI-SPEC |
 | Icon library | Material Symbols Outlined (variable font, Google CDN in layout.tsx) | Phase 1 UI-SPEC |
 | Headline font | Noto Serif (wght 400, 700; italic 400) via next/font CSS variable `--font-headline` | Phase 1 UI-SPEC |
-| Body/Label font | Manrope (wght 400, 600) via next/font CSS variable `--font-body` / `--font-label` | Phase 1 UI-SPEC |
+| Body/Label font | Manrope (wght 400, 600, 700) via next/font CSS variable `--font-body` / `--font-label` | Phase 1 UI-SPEC + Phase 4 fix (see Typography note) |
 
 **shadcn gate result:** `components.json` not found. Project uses manual Tailwind v4 @theme. shadcn is not used. Registry safety gate: not applicable.
 
@@ -60,7 +60,7 @@ Inherited from Phase 1. No new tokens needed. Phase 4 exceptions are extracted v
 | Value cards padding | `p-8` = 32px | Three value cards (Radical Empathy, Evidence Based, Nature Integrated) | about.html |
 | Team grid gap | `gap-12` = 48px | 3-provider grid | about.html |
 | Team section heading bottom | `mb-20` = 80px | Team header row to grid | about.html |
-| Provider image height | `h-[450px]` | Provider photo containers | about.html |
+| Provider image height | `h-[450px]` = 450px | Provider photo containers | about.html — **design exception:** 450 is not a multiple of 4 (450/4 = 112.5). This value is a verbatim source-of-truth override from `about.html` and is accepted as a design exception. Do not substitute with 448px or 452px. |
 | Provider card stagger 2 | `mt-12 md:mt-0` | Second provider card vertical offset | about.html |
 | Provider card stagger 3 | `mt-12 lg:mt-0` | Third provider card vertical offset | about.html |
 | Office Space grid gap | `gap-12` = 48px | 12-column layout (text+stats / photos) | about.html |
@@ -99,14 +99,17 @@ Inherited from Phase 1 and Phase 3. No new type roles. Phase 4 applies each role
 
 **Critical type overrides in Phase 4 (not defaults):**
 
-- **Services h1:** Uses `text-5xl md:text-6xl font-bold text-primary` — this is Manrope bold, NOT Noto Serif. Do not add `font-headline`. (Source: services.html, confirmed in RESEARCH.md Pitfall 2)
-- **Services section h2 headings:** Use `font-bold text-primary` — Manrope bold, not serif. Consistent with the bold sans-serif character of the Services page.
-- **Services "What to Expect" h2:** `text-4xl font-bold text-primary` — Manrope bold.
+- **Services h1:** Uses `text-5xl md:text-6xl font-bold text-primary` — this is Manrope bold (weight 700), NOT Noto Serif. Do not add `font-headline`. (Source: services.html, confirmed in RESEARCH.md Pitfall 2)
+- **Services section h2 headings:** Use `font-bold text-primary` — Manrope bold (weight 700), not serif. Consistent with the bold sans-serif character of the Services page.
+- **Services "What to Expect" h2:** `text-4xl font-bold text-primary` — Manrope bold (weight 700).
+- **Services step h3:** `text-xl font-bold mb-2` — Manrope bold (weight 700).
 - **About h1:** Uses `font-serif text-5xl md:text-6xl` — Noto Serif regular, warmer editorial tone.
 - **Mission card h3, Vision card h3:** `font-serif` — Noto Serif regular.
 - **Stat block numbers:** `font-serif text-primary` — Noto Serif large number treatment (same pattern as Phase 3 bento numbered circles).
 - **Provider h3 (team section):** `text-2xl font-serif` — Noto Serif regular.
 - **Step number circles:** `font-serif text-xl font-bold text-primary` — Noto Serif bold for the numeral inside each circle.
+
+**Manrope weight declaration note:** The `next/font` config for Manrope must declare weights `['400', '600', '700']` (or the variable-font range `400..700`). The Services page applies `font-bold` (Tailwind weight 700) to h1, section h2 headings, step h3 elements, and What to Expect h2. Without weight 700 loaded, browsers will synthesize bold, producing inconsistent rendering. Update the Manrope `next/font` call in `app/layout.tsx` accordingly if it currently only loads 400 and 600.
 
 ---
 
@@ -167,7 +170,7 @@ All components are purpose-built Tailwind server components — no external comp
 | Decorative background icon | Absolute, large, low opacity | `absolute -bottom-10 -right-10 opacity-20`, icon at `text-[12rem]` |
 | Value cards (3x) | Hover state changes background | `bg-surface-container-low p-8 rounded-xl hover:bg-surface-container-lowest transition-colors group` |
 | Team header row | Flex row with arrow buttons on right | `flex flex-col md:flex-row justify-between items-end mb-20 gap-8` |
-| Carousel arrows | Static, non-functional buttons | `<button>` with west/east Material Symbols icons, no onClick, no state |
+| Carousel arrows | Static, non-functional buttons with accessible labels | `<button aria-label="Previous provider">` (west icon) and `<button aria-label="Next provider">` (east icon), no onClick, no state |
 | Provider grid | 3-column with staggered vertical offsets | `grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12` |
 | Provider card image | Asymmetric radius + grayscale hover | `overflow-hidden` + `style={{ borderRadius: '1rem 1rem 1rem 0' }}` |
 | Provider photo | Grayscale-to-color transition | `w-full h-[450px] object-cover grayscale hover:grayscale-0 transition-all duration-700` |
@@ -205,7 +208,7 @@ All components are purpose-built Tailwind server components — no external comp
 |-------------|---------|----------|----------------|
 | Provider photo hover | About team card photos | Grayscale transitions to full color | `grayscale hover:grayscale-0 transition-all duration-700` |
 | Value card hover | About mission/vision value cards | Background lightens | `hover:bg-surface-container-lowest transition-colors` |
-| Carousel arrows | About team section prev/next buttons | Visual-only, no slide logic | Static `<button>` elements, no onClick, no state, no 'use client' |
+| Carousel arrows | About team section prev/next buttons | Visual-only, no slide logic | Static `<button aria-label="Previous provider">` and `<button aria-label="Next provider">` elements, no onClick, no state, no 'use client' |
 | Learn more gap | Services Psychiatric Eval card | Gap between text and arrow icon widens | `gap-2 group-hover:gap-3 transition-all` (parent has `group` class) |
 | Explore Modalities button | Services Therapy card | Hover state (no routing needed, demo) | Standard button, no active routing |
 | All page links | Nav links (existing) | No changes needed | Navbar.tsx unchanged |
@@ -301,26 +304,36 @@ All images are Google-hosted (`lh3.googleusercontent.com`). Established pattern 
 
 All icons use Material Symbols Outlined class. Default `font-variation-settings: 'FILL' 0, 'wght' 300` from globals.css applies unless overridden.
 
-| Icon name | Element | Size class | Fill override |
-|-----------|---------|------------|---------------|
-| `psychology` | About Mission card icon | `text-4xl` | None (FILL=0, default) |
-| `auto_awesome` | About Value card 1 (Radical Empathy) | `text-2xl` | None |
-| `balance` | About Value card 2 (Evidence Based) | `text-2xl` | None |
-| `filter_vintage` | About Value card 3 (Nature Integrated) | `text-2xl` | None |
-| `eco` | About Vision card decorative background | `text-[12rem]` | None |
-| `west` | About carousel prev button | `text-xl` | None |
-| `east` | About carousel next button | `text-xl` | None |
-| `clinical_notes` | Services Card A (Psychiatric Eval) | `text-4xl` | None |
-| `prescriptions` | Services Card B (Medication Mgmt) | `text-4xl` | None |
-| `psychology_alt` | Services Card C (Therapy & Coaching) | `text-4xl` | None |
-| `arrow_forward` | Services Card A "Learn more" link | `text-sm` | None |
-| `air` | Conditions: Anxiety | `text-2xl` | None |
-| `cloud` | Conditions: Depression | `text-2xl` | None |
-| `bolt` | Conditions: ADHD | `text-2xl` | None |
-| `waves` | Conditions: Bipolar | `text-2xl` | None |
-| `nightlight` | Conditions: PTSD | `text-2xl` | None |
-| `bedtime` | Conditions: Sleep | `text-2xl` | None |
-| `help_outline` | Conditions Treated card bottom note | `text-xl` | None |
+| Icon name | Element | Size class | Fill override | aria-label (if icon-only button) |
+|-----------|---------|------------|---------------|----------------------------------|
+| `psychology` | About Mission card icon | `text-4xl` | None (FILL=0, default) | — |
+| `auto_awesome` | About Value card 1 (Radical Empathy) | `text-2xl` | None | — |
+| `balance` | About Value card 2 (Evidence Based) | `text-2xl` | None | — |
+| `filter_vintage` | About Value card 3 (Nature Integrated) | `text-2xl` | None | — |
+| `eco` | About Vision card decorative background | `text-[12rem]` | None | — |
+| `west` | About carousel prev button | `text-xl` | None | `aria-label="Previous provider"` |
+| `east` | About carousel next button | `text-xl` | None | `aria-label="Next provider"` |
+| `clinical_notes` | Services Card A (Psychiatric Eval) | `text-4xl` | None | — |
+| `prescriptions` | Services Card B (Medication Mgmt) | `text-4xl` | None | — |
+| `psychology_alt` | Services Card C (Therapy & Coaching) | `text-4xl` | None | — |
+| `arrow_forward` | Services Card A "Learn more" link | `text-sm` | None | — |
+| `air` | Conditions: Anxiety | `text-2xl` | None | — |
+| `cloud` | Conditions: Depression | `text-2xl` | None | — |
+| `bolt` | Conditions: ADHD | `text-2xl` | None | — |
+| `waves` | Conditions: Bipolar | `text-2xl` | None | — |
+| `nightlight` | Conditions: PTSD | `text-2xl` | None | — |
+| `bedtime` | Conditions: Sleep | `text-2xl` | None | — |
+| `help_outline` | Conditions Treated card bottom note | `text-xl` | None | — |
+
+**Carousel button implementation note:** Both `west` and `east` icon buttons must carry an `aria-label` because they contain no visible text. Rendered as:
+```tsx
+<button aria-label="Previous provider">
+  <span className="material-symbols-outlined text-xl">west</span>
+</button>
+<button aria-label="Next provider">
+  <span className="material-symbols-outlined text-xl">east</span>
+</button>
+```
 
 ---
 
