@@ -28,8 +28,8 @@
 - [x] **HOME-01**: Hero section with headline, tagline, and dual CTA buttons
 - [x] **HOME-02**: Hero image with decorative blur element
 - [x] **HOME-03**: Philosophy section with quote, feature cards, and "Sanctuary Promise" block
-- [ ] **HOME-04**: Services bento grid with 4 service cards (varying sizes)
-- [ ] **HOME-05**: Testimonials section with 3 patient quotes
+- [x] **HOME-04**: Services bento grid with 4 service cards (varying sizes)
+- [x] **HOME-05**: Testimonials section with 3 patient quotes
 - [x] **HOME-06**: All sections match screen-examples/home.html layout and styling
 
 ### About Page
@@ -108,8 +108,8 @@
 | HOME-01 | Phase 3 | Complete |
 | HOME-02 | Phase 3 | Complete |
 | HOME-03 | Phase 3 | Complete |
-| HOME-04 | Phase 3 | Pending |
-| HOME-05 | Phase 3 | Pending |
+| HOME-04 | Phase 3 | Complete |
+| HOME-05 | Phase 3 | Complete |
 | HOME-06 | Phase 3 | Complete |
 | ABOUT-01 | Phase 4 | Pending |
 | ABOUT-02 | Phase 4 | Pending |

@@ -14,7 +14,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Foundation** - Next.js project scaffold with design system, fonts, icons, and Tailwind palette (completed 2026-03-28)
 - [x] **Phase 2: Navigation Shell** - Shared glass-effect nav bar and footer wired across all pages (completed 2026-03-28)
-- [ ] **Phase 3: Home Page** - Full hero, philosophy, services bento grid, and testimonials sections
+- [x] **Phase 3: Home Page** - Full hero, philosophy, services bento grid, and testimonials sections (completed 2026-03-28)
 - [ ] **Phase 4: Inner Pages** - About, Services pages built and matching screen-examples
 - [ ] **Phase 5: Resources, Contact & Deploy** - Resources and Contact pages complete, site live on Vercel
 
@@ -63,11 +63,11 @@ Plans:
   3. The services bento grid displays 4 service cards at varying sizes
   4. Three patient testimonial quotes appear in the testimonials section
   5. The page is responsive on mobile, tablet, and desktop viewports and hover effects are visible
-**Plans:** 1/2 plans executed
+**Plans:** 2/2 plans complete
 
 Plans:
 - [x] 03-01-PLAN.md — Hero section (headline, tagline, dual CTAs, hero image, decorative blur) + Philosophy section (quote, feature cards, Sanctuary Promise)
-- [ ] 03-02-PLAN.md — Services bento grid (4 cards, 12-column layout) + Testimonials (3 patient quotes)
+- [x] 03-02-PLAN.md — Services bento grid (4 cards, 12-column layout) + Testimonials (3 patient quotes)
 
 **UI hint**: yes
 
@@ -103,6 +103,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 |-------|----------------|--------|-----------|
 | 1. Foundation | 1/1 | Complete   | 2026-03-28 |
 | 2. Navigation Shell | 1/1 | Complete   | 2026-03-28 |
-| 3. Home Page | 1/2 | In Progress|  |
+| 3. Home Page | 2/2 | Complete   | 2026-03-28 |
 | 4. Inner Pages | 0/TBD | Not started | - |
 | 5. Resources, Contact & Deploy | 0/TBD | Not started | - |
