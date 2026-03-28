@@ -63,6 +63,7 @@ Inherited from Phase 1. No new tokens needed for this phase.
 | Decorative blur size | `w-48 h-48` = 192px | Hero decorative blur circle | home.html |
 | Hero image rotation | `rotate-2` | Hero image wrapper | home.html |
 | Touch targets (primary CTA) | `px-8 py-4` = 32px/16px | "Start Your Journey" button (meets 44px minimum) | home.html |
+| Badge vertical padding | `py-1.5` = 6px | Eyebrow "Psychiatry & Wellness" pill badge — preserves visual proportion from home.html verbatim. Intentional 1.5-step value, not a multiple of 4. | home.html |
 
 ---
 
@@ -72,7 +73,7 @@ Inherited from Phase 1. No new type roles needed.
 
 | Role | Family | Size | Weight | Line Height | Phase 3 Usage |
 |------|--------|------|--------|-------------|---------------|
-| Body | Manrope | 16px (base) | 400 regular | 1.5 (leading-relaxed) | Hero tagline paragraph, philosophy card body, testimonial quotes, bento card descriptions |
+| Body | Manrope | 16px (base) | 400 regular | 1.5 (leading-relaxed) | Hero tagline paragraph uses `text-lg` (18px) as a Body variant — same family and weight, larger size for hero prominence. Philosophy card body, testimonial quotes, bento card descriptions use base 16px. |
 | Label | Manrope | 14px (text-sm) / 10–12px (text-xs / text-[10px]) | 600 semibold | 1.4 | Eyebrow badge "Psychiatry & Wellness", bento card label "Individual & Couples", testimonial attribution "Patient since YYYY", Holistic Add-on tags (MINDFULNESS / NUTRITION / SLEEP HYGIENE), CTA button text |
 | Heading | Noto Serif | 20–36px (text-xl to text-4xl) | 400 regular | 1.2 | Section h2 headings ("Our Philosophy", "Summary of Services", "Kind Words"), philosophy quote (text-2xl, leading-relaxed), philosophy card h4 (text-xl), bento card h3 (text-2xl, text-3xl), Sanctuary Promise h3 (text-3xl) |
 | Display | Noto Serif | 48px mobile / 72px desktop (text-5xl / md:text-7xl) | 700 bold | 1.1 (leading-tight) | h1 hero headline (italic span for "Modern Mind" uses font-style italic, not a new weight) |
@@ -315,10 +316,10 @@ All copy extracted verbatim from home.html. No copy invention — use exact stri
 | Services subhead | "Comprehensive mental healthcare tailored to your unique rhythm and life stage." | home.html |
 | Card 1 title | "Psychiatric Evaluations" | home.html |
 | Card 1 body | "In-depth diagnostic assessments that look beyond symptoms to understand the root causes of your mental well-being." | home.html |
-| Card 1 CTA | "Learn More" (with arrow_forward icon) | home.html |
+| Card 1 CTA | "Learn More" (with arrow_forward icon) — verbatim from source — not to be changed | home.html |
 | Card 2 title | "Medication Management" | home.html |
 | Card 2 body | "Targeted pharmacological support with a focus on conservative and mindful prescribing." | home.html |
-| Card 2 CTA | "View Details" | home.html |
+| Card 2 CTA | "View Details" — verbatim from source — not to be changed | home.html |
 | Card 3 title | "Therapy & Coaching" | home.html |
 | Card 3 body | "Integrated psychotherapy sessions to help you develop tools for sustainable growth and emotional agility." | home.html |
 | Card 3 label | "Individual & Couples" | home.html |
