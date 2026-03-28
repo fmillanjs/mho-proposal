@@ -25,7 +25,7 @@ created: 2026-03-28
 | Component library | none (custom Tailwind components) | Phase 1 UI-SPEC |
 | Icon library | Material Symbols Outlined (variable font, Google CDN in layout.tsx) | Phase 1 UI-SPEC |
 | Headline font | Noto Serif (wght 400, 700; italic 400) via next/font CSS variable `--font-headline` | Phase 1 UI-SPEC |
-| Body/Label font | Manrope (wght 400, 600, 700) via next/font CSS variable `--font-body` / `--font-label` | Phase 1 UI-SPEC + Phase 4 fix (see Typography note) |
+| Body/Label font | Manrope (wght 400, 700) via next/font CSS variable `--font-body` / `--font-label` | Phase 1 UI-SPEC + Phase 4 weight reduction (2 declared levels: regular 400 + bold 700) |
 
 **shadcn gate result:** `components.json` not found. Project uses manual Tailwind v4 @theme. shadcn is not used. Registry safety gate: not applicable.
 
@@ -90,10 +90,12 @@ Inherited from Phase 1. No new tokens needed. Phase 4 exceptions are extracted v
 
 Inherited from Phase 1 and Phase 3. No new type roles. Phase 4 applies each role per screen-example below.
 
+**Declared weight levels (exactly 2):** regular (400) and bold (700). Manrope is a variable font; `next/font` loads `['400', '700']`. There is no discrete semibold (600) weight level in this contract — any element previously mapped to `font-semibold` is remapped to `font-bold` (700).
+
 | Role | Family | Size | Weight | Line Height | Phase 4 Usage |
 |------|--------|------|--------|-------------|---------------|
 | Body | Manrope | 16px (`text-base`) | 400 regular | 1.5 (`leading-relaxed`) | About provider bio, About paragraph text, Services bento card descriptions, Services step descriptions (`text-sm` = 14px variant acceptable per screen-example) |
-| Label | Manrope | 12px (`text-xs`) / 14px (`text-sm`) | 600 semibold | 1.4 | About eyebrow label (uppercase tracking-widest), provider role badge (uppercase tracking-widest text-xs), stat block label (uppercase tracking-widest text-xs), Services conditions items (text-sm), Services "Learn more" button |
+| Label | Manrope | 12px (`text-xs`) / 14px (`text-sm`) | 700 bold (`font-bold`) | 1.4 | About eyebrow label (uppercase tracking-widest), provider role badge (uppercase tracking-widest text-xs), stat block label (uppercase tracking-widest text-xs), Services conditions items (text-sm), Services "Learn more" button |
 | Heading | Noto Serif | 20–36px (`text-xl` to `text-4xl`) | 400 regular | 1.2 (`leading-tight`) | About section h2 headings ("Our Story", "Mission & Vision", "Meet the Team", "The Space"), About card h3/h4, Services "What to Expect" h2 (`font-bold` Manrope override — see note), Services step h3 |
 | Display | Noto Serif | 48px mobile / 72px desktop (`text-5xl` / `md:text-6xl`) | 400 regular | 1.1 (`leading-tight`) | About page h1 ("Where Science Meets the Soul") uses `font-serif text-5xl md:text-6xl` |
 
@@ -108,8 +110,9 @@ Inherited from Phase 1 and Phase 3. No new type roles. Phase 4 applies each role
 - **Stat block numbers:** `font-serif text-primary` — Noto Serif large number treatment (same pattern as Phase 3 bento numbered circles).
 - **Provider h3 (team section):** `text-2xl font-serif` — Noto Serif regular.
 - **Step number circles:** `font-serif text-xl font-bold text-primary` — Noto Serif bold for the numeral inside each circle.
+- **Gradient CTA button:** Uses `font-bold` (700) — not `font-semibold`. Apply `font-bold` to all CTA button labels.
 
-**Manrope weight declaration note:** The `next/font` config for Manrope must declare weights `['400', '600', '700']` (or the variable-font range `400..700`). The Services page applies `font-bold` (Tailwind weight 700) to h1, section h2 headings, step h3 elements, and What to Expect h2. Without weight 700 loaded, browsers will synthesize bold, producing inconsistent rendering. Update the Manrope `next/font` call in `app/layout.tsx` accordingly if it currently only loads 400 and 600.
+**Manrope weight declaration note:** The `next/font` config for Manrope must declare weights `['400', '700']` only. This is a variable font; the 400..700 range is fully available at runtime. Do NOT load weight 600 as a discrete value — the contract declares exactly 2 weight levels (regular 400, bold 700). Any Tailwind class `font-semibold` in Phase 4 components must be replaced with `font-bold`.
 
 ---
 
@@ -198,7 +201,7 @@ All components are purpose-built Tailwind server components — no external comp
 | Decorative blurs | Two circles behind image | tertiary-fixed + primary-fixed colored blurs, absolute positioned |
 | Numbered step | Flex row: circle number + text | `flex gap-6`, circle: `flex-shrink-0 w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center font-serif text-xl font-bold text-primary` |
 | Services final CTA | Centered, gradient primary button | `max-w-5xl mx-auto px-8 py-32 text-center` |
-| Gradient CTA button | from-primary to-primary-container | `bg-gradient-to-br from-primary to-primary-container text-on-primary px-10 py-4 rounded-full text-lg font-semibold shadow-lg` |
+| Gradient CTA button | from-primary to-primary-container | `bg-gradient-to-br from-primary to-primary-container text-on-primary px-10 py-4 rounded-full text-lg font-bold shadow-lg` |
 
 ---
 
