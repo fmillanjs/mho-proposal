@@ -46,7 +46,11 @@ Plans:
   3. The "Book Consultation" CTA button in the nav navigates to the Contact page
   4. The shared footer shows contact details, office hours, location, and social links
   5. On a mobile viewport the nav collapses to a hamburger menu (or equivalent) and the active page is visually indicated
-**Plans**: TBD
+**Plans:** 1 plan
+
+Plans:
+- [ ] 02-01-PLAN.md — Navbar (glass effect, mobile hamburger, active indicator, CTA) + Footer (4-column) + 5 page stubs + layout wiring
+
 **UI hint**: yes
 
 ### Phase 3: Home Page
@@ -93,7 +97,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 1/1 | Complete   | 2026-03-28 |
-| 2. Navigation Shell | 0/TBD | Not started | - |
+| 2. Navigation Shell | 0/1 | Planning complete | - |
 | 3. Home Page | 0/TBD | Not started | - |
 | 4. Inner Pages | 0/TBD | Not started | - |
 | 5. Resources, Contact & Deploy | 0/TBD | Not started | - |
