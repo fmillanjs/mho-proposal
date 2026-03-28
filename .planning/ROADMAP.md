@@ -15,7 +15,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 1: Foundation** - Next.js project scaffold with design system, fonts, icons, and Tailwind palette (completed 2026-03-28)
 - [x] **Phase 2: Navigation Shell** - Shared glass-effect nav bar and footer wired across all pages (completed 2026-03-28)
 - [x] **Phase 3: Home Page** - Full hero, philosophy, services bento grid, and testimonials sections (completed 2026-03-28)
-- [ ] **Phase 4: Inner Pages** - About, Services pages built and matching screen-examples
+- [x] **Phase 4: Inner Pages** - About, Services pages built and matching screen-examples (completed 2026-03-28)
 - [ ] **Phase 5: Resources, Contact & Deploy** - Resources and Contact pages complete, site live on Vercel
 
 ## Phase Details
@@ -79,10 +79,10 @@ Plans:
   1. The About page displays mission/vision content, the provider story, and the practice values section
   2. The Services page lists all four service offerings (Psychiatric Evaluations, Medication Management, Therapy & Coaching, Holistic Add-ons) with individual detail sections
   3. Both pages visually match their respective screen-examples layouts
-**Plans:** 1/2 plans executed
+**Plans:** 2/2 plans complete
 
 Plans:
-- [ ] 04-01-PLAN.md — About page (hero, mission/vision bento, team gallery, office space gallery, final CTA)
+- [x] 04-01-PLAN.md — About page (hero, mission/vision bento, team gallery, office space gallery, final CTA)
 - [x] 04-02-PLAN.md — Services page (hero, bento grid with 4 service cards, what-to-expect steps, final CTA)
 
 **UI hint**: yes
@@ -109,5 +109,5 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 | 1. Foundation | 1/1 | Complete   | 2026-03-28 |
 | 2. Navigation Shell | 1/1 | Complete   | 2026-03-28 |
 | 3. Home Page | 2/2 | Complete   | 2026-03-28 |
-| 4. Inner Pages | 1/2 | In Progress|  |
+| 4. Inner Pages | 2/2 | Complete   | 2026-03-28 |
 | 5. Resources, Contact & Deploy | 0/TBD | Not started | - |

@@ -34,16 +34,16 @@
 
 ### About Page
 
-- [ ] **ABOUT-01**: Mission and vision content section
-- [ ] **ABOUT-02**: Provider/team story section
-- [ ] **ABOUT-03**: Practice values or approach section
-- [ ] **ABOUT-04**: Page layout matches screen-examples/about.html
+- [x] **ABOUT-01**: Mission and vision content section
+- [x] **ABOUT-02**: Provider/team story section
+- [x] **ABOUT-03**: Practice values or approach section
+- [x] **ABOUT-04**: Page layout matches screen-examples/about.html
 
 ### Services Page
 
-- [ ] **SERV-01**: Clear breakdown of service offerings (Psychiatric Evaluations, Medication Management, Therapy & Coaching, Holistic Add-ons)
-- [ ] **SERV-02**: Individual service detail sections
-- [ ] **SERV-03**: Page layout matches screen-examples/services.html
+- [x] **SERV-01**: Clear breakdown of service offerings (Psychiatric Evaluations, Medication Management, Therapy & Coaching, Holistic Add-ons)
+- [x] **SERV-02**: Individual service detail sections
+- [x] **SERV-03**: Page layout matches screen-examples/services.html
 
 ### Resources Page
 
@@ -111,13 +111,13 @@
 | HOME-04 | Phase 3 | Complete |
 | HOME-05 | Phase 3 | Complete |
 | HOME-06 | Phase 3 | Complete |
-| ABOUT-01 | Phase 4 | Pending |
-| ABOUT-02 | Phase 4 | Pending |
-| ABOUT-03 | Phase 4 | Pending |
-| ABOUT-04 | Phase 4 | Pending |
-| SERV-01 | Phase 4 | Pending |
-| SERV-02 | Phase 4 | Pending |
-| SERV-03 | Phase 4 | Pending |
+| ABOUT-01 | Phase 4 | Complete |
+| ABOUT-02 | Phase 4 | Complete |
+| ABOUT-03 | Phase 4 | Complete |
+| ABOUT-04 | Phase 4 | Complete |
+| SERV-01 | Phase 4 | Complete |
+| SERV-02 | Phase 4 | Complete |
+| SERV-03 | Phase 4 | Complete |
 | RES-01 | Phase 5 | Pending |
 | RES-02 | Phase 5 | Pending |
 | RES-03 | Phase 5 | Pending |
