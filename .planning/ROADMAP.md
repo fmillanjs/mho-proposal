@@ -79,7 +79,12 @@ Plans:
   1. The About page displays mission/vision content, the provider story, and the practice values section
   2. The Services page lists all four service offerings (Psychiatric Evaluations, Medication Management, Therapy & Coaching, Holistic Add-ons) with individual detail sections
   3. Both pages visually match their respective screen-examples layouts
-**Plans**: TBD
+**Plans:** 2 plans
+
+Plans:
+- [ ] 04-01-PLAN.md — About page (hero, mission/vision bento, team gallery, office space gallery, final CTA)
+- [ ] 04-02-PLAN.md — Services page (hero, bento grid with 4 service cards, what-to-expect steps, final CTA)
+
 **UI hint**: yes
 
 ### Phase 5: Resources, Contact & Deploy
@@ -104,5 +109,5 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 | 1. Foundation | 1/1 | Complete   | 2026-03-28 |
 | 2. Navigation Shell | 1/1 | Complete   | 2026-03-28 |
 | 3. Home Page | 2/2 | Complete   | 2026-03-28 |
-| 4. Inner Pages | 0/TBD | Not started | - |
+| 4. Inner Pages | 0/2 | Planning complete | - |
 | 5. Resources, Contact & Deploy | 0/TBD | Not started | - |
