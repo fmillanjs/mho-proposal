@@ -13,7 +13,7 @@ Five phases take the project from a blank Next.js scaffold to a live, polished m
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Foundation** - Next.js project scaffold with design system, fonts, icons, and Tailwind palette (completed 2026-03-28)
-- [ ] **Phase 2: Navigation Shell** - Shared glass-effect nav bar and footer wired across all pages
+- [x] **Phase 2: Navigation Shell** - Shared glass-effect nav bar and footer wired across all pages (completed 2026-03-28)
 - [ ] **Phase 3: Home Page** - Full hero, philosophy, services bento grid, and testimonials sections
 - [ ] **Phase 4: Inner Pages** - About, Services pages built and matching screen-examples
 - [ ] **Phase 5: Resources, Contact & Deploy** - Resources and Contact pages complete, site live on Vercel
@@ -46,10 +46,10 @@ Plans:
   3. The "Book Consultation" CTA button in the nav navigates to the Contact page
   4. The shared footer shows contact details, office hours, location, and social links
   5. On a mobile viewport the nav collapses to a hamburger menu (or equivalent) and the active page is visually indicated
-**Plans:** 1 plan
+**Plans:** 1/1 plans complete
 
 Plans:
-- [ ] 02-01-PLAN.md — Navbar (glass effect, mobile hamburger, active indicator, CTA) + Footer (4-column) + 5 page stubs + layout wiring
+- [x] 02-01-PLAN.md — Navbar (glass effect, mobile hamburger, active indicator, CTA) + Footer (4-column) + 5 page stubs + layout wiring
 
 **UI hint**: yes
 
@@ -97,7 +97,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 1/1 | Complete   | 2026-03-28 |
-| 2. Navigation Shell | 0/1 | Planning complete | - |
+| 2. Navigation Shell | 1/1 | Complete   | 2026-03-28 |
 | 3. Home Page | 0/TBD | Not started | - |
 | 4. Inner Pages | 0/TBD | Not started | - |
 | 5. Resources, Contact & Deploy | 0/TBD | Not started | - |

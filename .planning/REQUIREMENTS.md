@@ -16,12 +16,12 @@
 
 ### Layout & Navigation
 
-- [ ] **NAV-01**: Shared glass-effect sticky navigation bar across all pages
-- [ ] **NAV-02**: Navigation links route between all 5 pages (Home, About, Services, Resources, Contact)
-- [ ] **NAV-03**: "Book Consultation" CTA button in nav (links to Contact page)
-- [ ] **NAV-04**: Shared footer with contact details, office hours, location, and social links
-- [ ] **NAV-05**: Mobile-responsive navigation (hamburger menu or equivalent)
-- [ ] **NAV-06**: Active page indicator in navigation
+- [x] **NAV-01**: Shared glass-effect sticky navigation bar across all pages
+- [x] **NAV-02**: Navigation links route between all 5 pages (Home, About, Services, Resources, Contact)
+- [x] **NAV-03**: "Book Consultation" CTA button in nav (links to Contact page)
+- [x] **NAV-04**: Shared footer with contact details, office hours, location, and social links
+- [x] **NAV-05**: Mobile-responsive navigation (hamburger menu or equivalent)
+- [x] **NAV-06**: Active page indicator in navigation
 
 ### Home Page
 
@@ -99,12 +99,12 @@
 | SETUP-04 | Phase 1 | Complete |
 | SETUP-05 | Phase 5 | Pending |
 | SETUP-06 | Phase 5 | Pending |
-| NAV-01 | Phase 2 | Pending |
-| NAV-02 | Phase 2 | Pending |
-| NAV-03 | Phase 2 | Pending |
-| NAV-04 | Phase 2 | Pending |
-| NAV-05 | Phase 2 | Pending |
-| NAV-06 | Phase 2 | Pending |
+| NAV-01 | Phase 2 | Complete |
+| NAV-02 | Phase 2 | Complete |
+| NAV-03 | Phase 2 | Complete |
+| NAV-04 | Phase 2 | Complete |
+| NAV-05 | Phase 2 | Complete |
+| NAV-06 | Phase 2 | Complete |
 | HOME-01 | Phase 3 | Pending |
 | HOME-02 | Phase 3 | Pending |
 | HOME-03 | Phase 3 | Pending |
