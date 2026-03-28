@@ -47,6 +47,60 @@ export default function HomePage() {
       </section>
 
       {/* Philosophy Section */}
+      <section className="py-32 px-6 bg-surface-container-low">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-20">
+            {/* Left column */}
+            <div className="md:col-span-2">
+              <h2 className="font-headline text-4xl text-primary mb-8">Our Philosophy</h2>
+              <p className="font-headline text-2xl leading-relaxed text-on-background mb-12">
+                &ldquo;We believe mental health is not merely the absence of distress, but the presence of{' '}
+                <span className="text-tertiary">inner resilience</span> and authentic connection to oneself.&rdquo;
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
+                {/* Card 1 — Grounded Presence */}
+                <div className="p-8 bg-surface rounded-xl rounded-tr-none shadow-sm border border-outline-variant/10">
+                  <span className="material-symbols-outlined text-tertiary text-4xl mb-4">energy_savings_leaf</span>
+                  <h4 className="font-headline text-xl mb-2 text-on-background">Grounded Presence</h4>
+                  <p className="text-on-surface-variant text-sm leading-relaxed">
+                    We create a stable, non-judgmental space where you can feel heard and truly seen in your entirety.
+                  </p>
+                </div>
+                {/* Card 2 — Evidence-Based */}
+                <div className="p-8 bg-surface rounded-xl rounded-bl-none shadow-sm border border-outline-variant/10">
+                  <span className="material-symbols-outlined text-primary text-4xl mb-4">clinical_notes</span>
+                  <h4 className="font-headline text-xl mb-2 text-on-background">Evidence-Based</h4>
+                  <p className="text-on-surface-variant text-sm leading-relaxed">
+                    Our clinical decisions are rooted in the latest neuropsychiatric research and therapeutic standards.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Right column — Sanctuary Promise */}
+            <div className="flex flex-col justify-center bg-primary-container p-12 rounded-[2.5rem] text-on-primary-container">
+              <h3 className="font-headline text-3xl mb-6">The Sanctuary Promise</h3>
+              <p className="mb-8 opacity-90 leading-relaxed">
+                You are never just a diagnosis. Our approach is deeply personalized, considering your biological, psychological, and social environment.
+              </p>
+              <ul className="space-y-4">
+                <li className="flex items-center gap-3">
+                  <span className="material-symbols-outlined text-sm">check_circle</span>
+                  <span>60-minute initial evals</span>
+                </li>
+                <li className="flex items-center gap-3">
+                  <span className="material-symbols-outlined text-sm">check_circle</span>
+                  <span>Direct provider access</span>
+                </li>
+                <li className="flex items-center gap-3">
+                  <span className="material-symbols-outlined text-sm">check_circle</span>
+                  <span>Collaborative care models</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* Services Section */}
     </main>
