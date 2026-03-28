@@ -63,7 +63,12 @@ Plans:
   3. The services bento grid displays 4 service cards at varying sizes
   4. Three patient testimonial quotes appear in the testimonials section
   5. The page is responsive on mobile, tablet, and desktop viewports and hover effects are visible
-**Plans**: TBD
+**Plans:** 2 plans
+
+Plans:
+- [ ] 03-01-PLAN.md — Hero section (headline, tagline, dual CTAs, hero image, decorative blur) + Philosophy section (quote, feature cards, Sanctuary Promise)
+- [ ] 03-02-PLAN.md — Services bento grid (4 cards, 12-column layout) + Testimonials (3 patient quotes)
+
 **UI hint**: yes
 
 ### Phase 4: Inner Pages
@@ -98,6 +103,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 |-------|----------------|--------|-----------|
 | 1. Foundation | 1/1 | Complete   | 2026-03-28 |
 | 2. Navigation Shell | 1/1 | Complete   | 2026-03-28 |
-| 3. Home Page | 0/TBD | Not started | - |
+| 3. Home Page | 0/2 | Planning complete | - |
 | 4. Inner Pages | 0/TBD | Not started | - |
 | 5. Resources, Contact & Deploy | 0/TBD | Not started | - |
