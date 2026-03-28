@@ -56,21 +56,25 @@ Exceptions:
 
 ## Typography
 
+Two weights only: 400 (regular) and 700 (bold). No other weights permitted.
+
 | Role | Size | Weight | Line Height | Font | Usage |
 |------|------|--------|-------------|------|-------|
-| Body | 16px (`text-base`) | 400 (regular) | 1.5 (`leading-relaxed`) | Manrope | Paragraph text, form labels, FAQ answer text |
-| Label | 10px (`text-[10px]`) | 700 (bold) | 1.5 | Manrope | Uppercase tracking-widest badges, form field labels, footer legal |
-| Heading | 28px (`text-2xl`) / 32px (`text-3xl`) | 700 (bold) | 1.2 | Manrope (body headings) / Noto Serif (page headings) | Section headings, FAQ question text (`text-lg font-bold`), card titles |
+| Label | 12px (`text-xs`) | 700 (bold) | 1.5 | Manrope | Uppercase tracking-widest badges, form field labels, footer legal, HIPAA disclaimer |
+| Body | 16px (`text-base`) | 400 (regular) | 1.5 (`leading-relaxed`) | Manrope | Paragraph text, form labels, FAQ answer text, taglines |
+| Heading | 20px–36px (`text-xl` to `text-4xl`) | 700 (bold) | 1.2 | Manrope (body headings) / Noto Serif (page headings) | Section headings, FAQ question text, card titles, Crisis Lifeline headings |
 | Display | 48px–60px (`text-5xl` / `text-6xl`) | 700 (bold) | 1.1 (`leading-tight`) | Noto Serif (Contact h1) / Manrope (Resources h1) | Page-level hero headlines |
 
 Typography rules for this phase:
 - Resources page `h1`: `text-5xl md:text-6xl font-bold text-on-surface leading-tight` — Manrope (no `font-headline` class per screen example)
 - Contact page `h1`: `font-headline text-5xl md:text-6xl text-primary font-bold tracking-tight` — Noto Serif
-- FAQ question text: `font-bold text-lg` — Manrope semibold, approximately 18px
-- FAQ answer text: `text-sm leading-relaxed text-on-surface-variant` — 14px Manrope at 1.5
-- Form field labels: `text-xs font-bold text-on-surface-variant uppercase tracking-wider` — 12px Manrope bold
-- Office detail labels: `font-label text-xs font-bold text-on-surface-variant uppercase` — 12px Manrope bold
-- Crisis Lifeline heading: `font-headline text-3xl text-on-secondary-fixed font-semibold` — Noto Serif 30px
+- FAQ question text: `font-bold text-xl` — Manrope bold, 20px (heading role)
+- FAQ answer text: `text-base leading-relaxed text-on-surface-variant` — 16px Manrope regular (body role)
+- Form field labels: `text-xs font-bold text-on-surface-variant uppercase tracking-wider` — 12px Manrope bold (label role)
+- Office detail labels: `font-label text-xs font-bold text-on-surface-variant uppercase` — 12px Manrope bold (label role)
+- Crisis Lifeline heading (both pages): `font-headline text-3xl text-on-secondary-fixed font-bold` — Noto Serif bold, ~30px (heading role)
+- Contact form heading / Office Details heading: `font-headline text-2xl text-primary font-bold` — Noto Serif bold (heading role)
+- Newsletter card: heading at heading role (`text-2xl font-bold`), body at body role (`text-base`)
 
 > Source: screen-examples/resources.html and screen-examples/contact.html direct inspection
 
@@ -110,6 +114,15 @@ Surface tokens:
 Color constraint: No purple anywhere. All tokens resolved from `globals.css` `@theme` block — do NOT use Tailwind built-in colors (e.g., `bg-stone-*`, `bg-emerald-*`).
 
 > Source: REQUIREMENTS.md DESIGN-02 + CLAUDE.md + globals.css @theme block + screen-examples
+
+---
+
+## Focal Points
+
+| Page | Primary Focal Point |
+|------|---------------------|
+| Resources | The Practice Insights bento grid featured card (col-span-8) — large editorial image with "Understanding Somatic Grounding in Daily Life" headline draws the eye immediately after the hero |
+| Contact | The 988 Crisis Lifeline banner (`bg-secondary-container`) — highest-contrast warm surface block, positioned first in main content below the hero, establishes urgency and trust before the form |
 
 ---
 
@@ -171,7 +184,7 @@ Color constraint: No purple anywhere. All tokens resolved from `globals.css` `@t
 - Submit button: `type="button"` (prevents form submission/navigation)
 - Input focus ring: `focus:ring-2 focus:ring-primary/40` — sage green glow
 - No validation states required (visual demo)
-- HIPAA disclaimer text below submit: 10px Manrope, centered on mobile, left on md+
+- HIPAA disclaimer text below submit: `text-xs` (12px) Manrope, centered on mobile, left on md+
 
 ### Map Placeholder (Contact page)
 
@@ -204,7 +217,7 @@ Color constraint: No purple anywhere. All tokens resolved from `globals.css` `@t
 | Newsletter card heading | "Newsletter" |
 | Newsletter card body | "Monthly wisdom delivered to your inbox." |
 | Newsletter input placeholder | "Email Address" |
-| Newsletter CTA button | "Subscribe" |
+| Newsletter CTA button | "Subscribe to Newsletter" |
 | FAQ section heading | "Common Inquiries" |
 | FAQ section subheading | "Everything you need to know about starting your care at Grounded Sanctuary." |
 | FAQ sub-CTA heading | "Still have questions?" |
