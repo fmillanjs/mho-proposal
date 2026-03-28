@@ -19,6 +19,11 @@ A polished, live demo that proves we can deliver exactly what the client describ
 - Warm cream background (#fcf9f4) applied globally — Phase 1
 - Earthy color palette (no purple) codified — Phase 1
 - Typography hierarchy (Noto Serif headlines, Manrope body) — Phase 1
+- Glass-effect sticky navigation bar across all pages — Phase 2
+- Navigation routes between all 5 pages (client-side) — Phase 2
+- "Book Consultation" CTA links to Contact page — Phase 2
+- 4-column footer (branding, contact, hours, location) — Phase 2
+- Mobile hamburger menu with active page indicator — Phase 2
 
 ### Active
 
@@ -89,4 +94,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-03-28 after Phase 1 completion*
+*Last updated: 2026-03-28 after Phase 2 completion*
