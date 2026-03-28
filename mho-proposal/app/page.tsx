@@ -1,20 +1,9 @@
-export default function SmokeTest() {
+export default function HomePage() {
   return (
-    <main className="min-h-screen bg-background p-12">
-      <h1 className="font-headline text-5xl font-bold text-primary italic mb-4">
-        Grounded Sanctuary
-      </h1>
-      <p className="font-body text-base text-on-surface mb-6">
-        This body copy uses Manrope 400. Design system tokens are loading correctly.
-      </p>
-      <div className="flex items-center gap-2 text-tertiary">
-        <span className="material-symbols-outlined">favorite</span>
-        <span className="font-label text-sm font-semibold tracking-widest uppercase">
-          Material Symbols Active
-        </span>
-      </div>
-      <div className="mt-8 px-6 py-4 bg-primary text-on-primary rounded-full inline-block font-label text-sm font-semibold">
-        Primary Button Token
+    <main className="pt-20">
+      <div className="max-w-7xl mx-auto px-6 py-32">
+        <h1 className="font-headline text-5xl text-on-background mb-4">Home</h1>
+        <p className="text-on-surface-variant">Home page content coming in Phase 3.</p>
       </div>
     </main>
   )
