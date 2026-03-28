@@ -2,15 +2,15 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: verifying
-stopped_at: Phase 4 UI-SPEC approved
-last_updated: "2026-03-28T15:10:14.724Z"
+status: executing
+stopped_at: Completed 04-inner-pages-02-PLAN.md
+last_updated: "2026-03-28T15:56:22.793Z"
 last_activity: 2026-03-28
 progress:
   total_phases: 5
   completed_phases: 3
-  total_plans: 4
-  completed_plans: 4
+  total_plans: 6
+  completed_plans: 5
   percent: 0
 ---
 
@@ -21,13 +21,13 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-28)
 
 **Core value:** A polished, live demo that proves we can deliver exactly what the client described — warm, calming, professional, and conversion-ready.
-**Current focus:** Phase 03 — home-page
+**Current focus:** Phase 04 — inner-pages
 
 ## Current Position
 
-Phase: 4
-Plan: Not started
-Status: Phase complete — ready for verification
+Phase: 04 (inner-pages) — EXECUTING
+Plan: 2 of 2
+Status: Ready to execute
 Last activity: 2026-03-28
 
 Progress: [░░░░░░░░░░] 0%
@@ -56,6 +56,7 @@ Progress: [░░░░░░░░░░] 0%
 | Phase 02-navigation-shell P01 | 8 | 2 tasks | 8 files |
 | Phase 03-home-page P01 | 8 | 2 tasks | 1 files |
 | Phase 03-home-page P02 | 3 minutes | 2 tasks | 1 files |
+| Phase 04-inner-pages P02 | 2 minutes | 2 tasks | 1 files |
 
 ## Accumulated Context
 
@@ -78,6 +79,8 @@ Recent decisions affecting current work:
 - [Phase 03-home-page]: text-base used instead of text-md — Tailwind v4 has no text-md utility
 - [Phase 03-home-page]: Plain img tag for Holistic Add-ons external Google URL — simpler in overflow-hidden container, no domain allowlist needed
 - [Phase 03-home-page]: fontVariationSettings FILL=1 inline style on format_quote icons — overrides globals.css FILL=0 default to render filled variant
+- [Phase 04-inner-pages]: Services h1 uses font-bold (Manrope) not font-serif — deliberate per services.html design
+- [Phase 04-inner-pages]: Plain img tags for Google-hosted images in services page — avoids next/image domain allowlist
 
 ### Pending Todos
 
@@ -89,6 +92,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-28T15:10:14.721Z
-Stopped at: Phase 4 UI-SPEC approved
-Resume file: .planning/phases/04-inner-pages/04-UI-SPEC.md
+Last session: 2026-03-28T15:56:22.790Z
+Stopped at: Completed 04-inner-pages-02-PLAN.md
+Resume file: None
