@@ -7,10 +7,10 @@
 
 ### Project Setup
 
-- [ ] **SETUP-01**: Next.js project initialized with App Router and Tailwind CSS
-- [ ] **SETUP-02**: Tailwind config includes full MD3 color palette from screen-examples
-- [ ] **SETUP-03**: Google Fonts loaded (Noto Serif + Manrope)
-- [ ] **SETUP-04**: Material Symbols Outlined icons integrated
+- [x] **SETUP-01**: Next.js project initialized with App Router and Tailwind CSS
+- [x] **SETUP-02**: Tailwind config includes full MD3 color palette from screen-examples
+- [x] **SETUP-03**: Google Fonts loaded (Noto Serif + Manrope)
+- [x] **SETUP-04**: Material Symbols Outlined icons integrated
 - [ ] **SETUP-05**: GitHub repo created (mho-proposal) and code pushed
 - [ ] **SETUP-06**: Vercel deployment configured and live
 
@@ -61,9 +61,9 @@
 
 ### Design System
 
-- [ ] **DESIGN-01**: Warm cream background (#fcf9f4) applied globally
-- [ ] **DESIGN-02**: Earthy color palette (sage green primary, warm brown secondary, clay tertiary) — no purple
-- [ ] **DESIGN-03**: Typography hierarchy (Noto Serif for headlines, Manrope for body)
+- [x] **DESIGN-01**: Warm cream background (#fcf9f4) applied globally
+- [x] **DESIGN-02**: Earthy color palette (sage green primary, warm brown secondary, clay tertiary) — no purple
+- [x] **DESIGN-03**: Typography hierarchy (Noto Serif for headlines, Manrope for body)
 - [ ] **DESIGN-04**: Responsive design works on mobile, tablet, and desktop
 - [ ] **DESIGN-05**: Smooth page transitions and hover effects
 - [ ] **DESIGN-06**: Placeholder images from external URLs (Google hosted images from examples)
@@ -93,10 +93,10 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| SETUP-01 | Phase 1 | Pending |
-| SETUP-02 | Phase 1 | Pending |
-| SETUP-03 | Phase 1 | Pending |
-| SETUP-04 | Phase 1 | Pending |
+| SETUP-01 | Phase 1 | Complete |
+| SETUP-02 | Phase 1 | Complete |
+| SETUP-03 | Phase 1 | Complete |
+| SETUP-04 | Phase 1 | Complete |
 | SETUP-05 | Phase 5 | Pending |
 | SETUP-06 | Phase 5 | Pending |
 | NAV-01 | Phase 2 | Pending |
@@ -126,9 +126,9 @@
 | CONT-02 | Phase 5 | Pending |
 | CONT-03 | Phase 5 | Pending |
 | CONT-04 | Phase 5 | Pending |
-| DESIGN-01 | Phase 1 | Pending |
-| DESIGN-02 | Phase 1 | Pending |
-| DESIGN-03 | Phase 1 | Pending |
+| DESIGN-01 | Phase 1 | Complete |
+| DESIGN-02 | Phase 1 | Complete |
+| DESIGN-03 | Phase 1 | Complete |
 | DESIGN-04 | Phase 3 | Pending |
 | DESIGN-05 | Phase 3 | Pending |
 | DESIGN-06 | Phase 3 | Pending |

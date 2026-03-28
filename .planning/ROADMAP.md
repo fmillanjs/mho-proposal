@@ -12,7 +12,7 @@ Five phases take the project from a blank Next.js scaffold to a live, polished m
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation** - Next.js project scaffold with design system, fonts, icons, and Tailwind palette
+- [x] **Phase 1: Foundation** - Next.js project scaffold with design system, fonts, icons, and Tailwind palette (completed 2026-03-28)
 - [ ] **Phase 2: Navigation Shell** - Shared glass-effect nav bar and footer wired across all pages
 - [ ] **Phase 3: Home Page** - Full hero, philosophy, services bento grid, and testimonials sections
 - [ ] **Phase 4: Inner Pages** - About, Services pages built and matching screen-examples
@@ -29,10 +29,10 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. Tailwind config contains the full MD3 color palette (cream background, sage green, warm brown, clay) and no purple values
   3. Noto Serif and Manrope fonts render correctly in the browser
   4. Material Symbols Outlined icons display when used in a component
-**Plans:** 1 plan
+**Plans:** 1/1 plans complete
 
 Plans:
-- [ ] 01-01-PLAN.md — Scaffold Next.js project, configure Tailwind v4 design system, fonts, icons, and smoke test page
+- [x] 01-01-PLAN.md — Scaffold Next.js project, configure Tailwind v4 design system, fonts, icons, and smoke test page
 
 **UI hint**: yes
 
@@ -92,7 +92,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/1 | Planning | - |
+| 1. Foundation | 1/1 | Complete   | 2026-03-28 |
 | 2. Navigation Shell | 0/TBD | Not started | - |
 | 3. Home Page | 0/TBD | Not started | - |
 | 4. Inner Pages | 0/TBD | Not started | - |
