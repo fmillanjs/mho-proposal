@@ -25,10 +25,12 @@ created: 2026-03-28
 | Preset | not applicable | — |
 | Component library | none (custom Tailwind components) | screen-examples HTML |
 | Icon library | Material Symbols Outlined (variable font, Google Fonts CDN) | screen-examples HTML |
-| Headline font | Noto Serif (wght 400, 600, 700; italic 400) | screen-examples HTML |
-| Body/Label font | Manrope (wght 300, 400, 500, 600) | screen-examples HTML |
+| Headline font | Noto Serif (wght 400, 700; italic 400) | screen-examples HTML |
+| Body/Label font | Manrope (wght 400, 600) | screen-examples HTML |
 
 **shadcn gate result:** No `components.json` found. Project is NOT React/Next.js yet — Phase 1 creates the scaffold. shadcn is not used; the design system is a manually-authored Tailwind config extracted directly from the HTML screen-examples.
+
+**Font loading:** Google Fonts `<link>` requests `Noto+Serif:ital,wght@0,400;0,700;1,400` and `Manrope:wght@400;600` only. Weights 300, 500, and 600 (Noto Serif) are removed from loading.
 
 ---
 
@@ -57,21 +59,23 @@ Exceptions:
 
 ## Typography
 
-| Role | Family | Size | Weight | Line Height | Source |
+Exactly 4 size roles. Exactly 2 weights per family. All typographic usages (body text, labels, eyebrow/badge, fine print, nav links, quotes, headings, display) map to one of these four roles.
+
+| Role | Family | Size | Weight | Line Height | Covers |
 |------|--------|------|--------|-------------|--------|
-| Body | Manrope | 16px (base) | 400 (regular) | 1.5 (leading-relaxed) | screen-examples HTML |
-| Label | Manrope | 14px (text-sm) | 600 (semibold) | 1.4 | screen-examples HTML |
-| Heading (h2–h4) | Noto Serif | 20–36px (text-xl to text-4xl) | 400 (regular serif) | 1.2 | screen-examples HTML |
-| Display (h1) | Noto Serif | 48–72px (text-5xl to text-7xl, responsive) | 400 (regular serif, italic variant used) | 1.1 (leading-tight) | screen-examples HTML |
+| Body | Manrope | 16px (base) | 400 (regular) | 1.5 (leading-relaxed) | Default paragraph text, nav default links |
+| Label | Manrope | 14px (text-sm) — also 10–12px for eyebrow/badge/fine-print via `text-xs` / `text-[10px]` | 600 (semibold) | 1.4 | Labels, eyebrow/badge uppercase-tracking text, footer fine print (all set tracking-widest uppercase), nav active links |
+| Heading | Noto Serif | 20–36px (text-xl to text-4xl) — extends to 24px (text-2xl) for pull-quotes | 400 (regular) | 1.2 | h2–h4 section headings, pull-quote text (italic variant) |
+| Display | Noto Serif | 48–72px (text-5xl to text-7xl, responsive) | 700 (bold) | 1.1 (leading-tight) | h1 hero headline (italic variant applied via font-style, not a separate weight) |
 
-Additional type notes from screen-examples:
-- Eyebrow/badge labels: Manrope 10–12px, weight 700, `tracking-widest uppercase`
-- Quote text: Noto Serif 24px (text-2xl), weight 400, `leading-relaxed italic`
-- Footer fine print: Manrope 10px (text-[10px]), weight 400, `tracking-widest uppercase`
-- Nav links: Manrope 14px (text-sm), weight 400 default / weight 700 active state
-- Icon size in body context: 24px (default Material Symbols `opsz` 24); decorative large icons: 40–48px (text-4xl to text-5xl)
+Weight consolidation decisions:
+- Manrope 300 (light) removed. No role requires it; body text uses 400.
+- Manrope 500 (medium) removed. Emphasis uses 600 (semibold).
+- Noto Serif 600 removed. Heading role uses 400; Display role uses 700.
+- Nav active state: uses Label weight 600 (semibold) — not 700.
+- Eyebrow/badge text: uses Label weight 600 (semibold) — not 700.
 
-Font variation settings for Material Symbols Outlined: `'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24` (filled variant used for quote icons: `'FILL' 1`)
+Material Symbols font-variation-settings: `'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24` (default); `'FILL' 1` for decorative quote icons. Icon sizing: 24px in body context; 40–48px for decorative large icons.
 
 ---
 
@@ -206,7 +210,7 @@ These are the deliverables Phase 1 must produce. No UI components are built in t
 |-------------|-----------|-------------|
 | `tailwind.config.ts` | Full MD3 color token map, fontFamily, borderRadius | SETUP-02, DESIGN-01, DESIGN-02 |
 | `app/globals.css` | Body font default (Manrope), background color, Material Symbols font-variation-settings | SETUP-03, DESIGN-03 |
-| Google Fonts `<link>` in `layout.tsx` | Noto Serif (400, 600, 700, italic 400) + Manrope (300, 400, 500, 600) | SETUP-03 |
+| Google Fonts `<link>` in `layout.tsx` | Noto Serif (wght 400, 700; italic 400) + Manrope (wght 400, 600) | SETUP-03 |
 | Material Symbols `<link>` in `layout.tsx` | Variable font with FILL 0..1, wght 100..700 | SETUP-04 |
 | Smoke-test component | Single `app/page.tsx` that renders one headline (Noto Serif), one body paragraph (Manrope), one Material Symbol icon, and one primary-colored element to verify all tokens load | SETUP-01 |
 
