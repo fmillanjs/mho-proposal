@@ -29,7 +29,11 @@ Decimal phases appear between their surrounding integers in numeric order.
   2. Tailwind config contains the full MD3 color palette (cream background, sage green, warm brown, clay) and no purple values
   3. Noto Serif and Manrope fonts render correctly in the browser
   4. Material Symbols Outlined icons display when used in a component
-**Plans**: TBD
+**Plans:** 1 plan
+
+Plans:
+- [ ] 01-01-PLAN.md — Scaffold Next.js project, configure Tailwind v4 design system, fonts, icons, and smoke test page
+
 **UI hint**: yes
 
 ### Phase 2: Navigation Shell
@@ -88,7 +92,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/TBD | Not started | - |
+| 1. Foundation | 0/1 | Planning | - |
 | 2. Navigation Shell | 0/TBD | Not started | - |
 | 3. Home Page | 0/TBD | Not started | - |
 | 4. Inner Pages | 0/TBD | Not started | - |
