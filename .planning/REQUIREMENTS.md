@@ -11,8 +11,8 @@
 - [x] **SETUP-02**: Tailwind config includes full MD3 color palette from screen-examples
 - [x] **SETUP-03**: Google Fonts loaded (Noto Serif + Manrope)
 - [x] **SETUP-04**: Material Symbols Outlined icons integrated
-- [ ] **SETUP-05**: GitHub repo created (mho-proposal) and code pushed
-- [ ] **SETUP-06**: Vercel deployment configured and live
+- [x] **SETUP-05**: GitHub repo created (mho-proposal) and code pushed
+- [x] **SETUP-06**: Vercel deployment configured and live
 
 ### Layout & Navigation
 
@@ -97,8 +97,8 @@
 | SETUP-02 | Phase 1 | Complete |
 | SETUP-03 | Phase 1 | Complete |
 | SETUP-04 | Phase 1 | Complete |
-| SETUP-05 | Phase 5 | Pending |
-| SETUP-06 | Phase 5 | Pending |
+| SETUP-05 | Phase 5 | Complete |
+| SETUP-06 | Phase 5 | Complete |
 | NAV-01 | Phase 2 | Complete |
 | NAV-02 | Phase 2 | Complete |
 | NAV-03 | Phase 2 | Complete |

@@ -2,15 +2,15 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: executing
-stopped_at: Completed 05-01-PLAN.md — Resources page
-last_updated: "2026-03-28T16:49:14.127Z"
+status: verifying
+stopped_at: "Checkpoint: Task 3 human-verify — 05-03 GitHub and Vercel deployment complete, awaiting live site visual verification"
+last_updated: "2026-03-28T16:53:45.450Z"
 last_activity: 2026-03-28
 progress:
   total_phases: 5
-  completed_phases: 4
+  completed_phases: 5
   total_plans: 9
-  completed_plans: 8
+  completed_plans: 9
   percent: 0
 ---
 
@@ -27,7 +27,7 @@ See: .planning/PROJECT.md (updated 2026-03-28)
 
 Phase: 05 (resources-contact-deploy) — EXECUTING
 Plan: 3 of 3
-Status: Ready to execute
+Status: Phase complete — ready for verification
 Last activity: 2026-03-28
 
 Progress: [░░░░░░░░░░] 0%
@@ -60,6 +60,7 @@ Progress: [░░░░░░░░░░] 0%
 | Phase 04-inner-pages P01 | 4 minutes | 2 tasks | 1 files |
 | Phase 05-resources-contact-deploy P02 | 5min | 1 tasks | 1 files |
 | Phase 05-resources-contact-deploy P01 | 8 minutes | 2 tasks | 2 files |
+| Phase 05-resources-contact-deploy P03 | 3min | 2 tasks | 0 files |
 
 ## Accumulated Context
 
@@ -91,6 +92,8 @@ Recent decisions affecting current work:
 - [Phase 05-resources-contact-deploy]: Resources h1 uses Manrope font-bold (no font-headline) per UI-SPEC
 - [Phase 05-resources-contact-deploy]: FaqAccordion extracted as client component to keep page.tsx as pure server component
 - [Phase 05-resources-contact-deploy]: Plain img tags for bento card images — avoids next/image domain allowlist for Google-hosted URLs
+- [Phase 05-resources-contact-deploy]: Git repo root is /home/doctor/proposals/MHO (not mho-proposal subdirectory) — gh repo create run from MHO root
+- [Phase 05-resources-contact-deploy]: Vercel aliased deployment URL: mho-proposal.vercel.app (cleaner than hash URL for proposal sharing)
 
 ### Pending Todos
 
@@ -102,6 +105,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-28T16:49:14.125Z
-Stopped at: Completed 05-01-PLAN.md — Resources page
+Last session: 2026-03-28T16:53:45.448Z
+Stopped at: Checkpoint: Task 3 human-verify — 05-03 GitHub and Vercel deployment complete, awaiting live site visual verification
 Resume file: None
