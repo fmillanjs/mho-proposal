@@ -97,8 +97,8 @@
 | SETUP-02 | Phase 1 | Pending |
 | SETUP-03 | Phase 1 | Pending |
 | SETUP-04 | Phase 1 | Pending |
-| SETUP-05 | Phase 1 | Pending |
-| SETUP-06 | Phase 1 | Pending |
+| SETUP-05 | Phase 5 | Pending |
+| SETUP-06 | Phase 5 | Pending |
 | NAV-01 | Phase 2 | Pending |
 | NAV-02 | Phase 2 | Pending |
 | NAV-03 | Phase 2 | Pending |
@@ -140,4 +140,4 @@
 
 ---
 *Requirements defined: 2026-03-28*
-*Last updated: 2026-03-28 after initial definition*
+*Last updated: 2026-03-28 after roadmap creation (SETUP-05, SETUP-06 moved from Phase 1 to Phase 5 — GitHub push and Vercel deploy are final-step activities)*
