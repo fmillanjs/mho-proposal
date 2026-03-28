@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services | Grounded Sanctuary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "background": "#fcf9f4",
+              "on-primary-fixed-variant": "#3c4a3c",
+              "error-container": "#ffdad6",
+              "on-background": "#1c1c19",
+              "on-tertiary-fixed-variant": "#683b29",
+              "secondary-fixed-dim": "#e1c1a2",
+              "on-error-container": "#93000a",
+              "surface": "#fcf9f4",
+              "tertiary-fixed": "#ffdbce",
+              "on-tertiary-container": "#fffbff",
+              "on-secondary-container": "#796046",
+              "on-secondary-fixed": "#291805",
+              "error": "#ba1a1a",
+              "tertiary": "#80503c",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-container": "#9c6853",
+              "outline": "#747872",
+              "primary-container": "#697969",
+              "primary-fixed": "#d6e7d4",
+              "surface-variant": "#e5e2dd",
+              "on-surface-variant": "#434842",
+              "on-primary-container": "#f7fff3",
+              "on-secondary": "#ffffff",
+              "on-surface": "#1c1c19",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed": "#111f13",
+              "surface-container-highest": "#e5e2dd",
+              "inverse-primary": "#bacbb8",
+              "on-error": "#ffffff",
+              "on-tertiary-fixed": "#331104",
+              "outline-variant": "#c4c8c0",
+              "inverse-on-surface": "#f3f0eb",
+              "secondary-container": "#ffdcbd",
+              "secondary": "#725a41",
+              "surface-container-low": "#f6f3ee",
+              "primary": "#516051",
+              "primary-fixed-dim": "#bacbb8",
+              "on-primary": "#ffffff",
+              "surface-bright": "#fcf9f4",
+              "surface-container": "#f0ede8",
+              "secondary-fixed": "#ffdcbd",
+              "tertiary-fixed-dim": "#f8b89f",
+              "surface-tint": "#536253",
+              "inverse-surface": "#31302d",
+              "surface-dim": "#dcdad5",
+              "on-secondary-fixed-variant": "#59422b",
+              "surface-container-high": "#ebe8e3"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      body { font-family: 'Manrope', sans-serif; background-color: #fcf9f4; color: #1c1c19; }
+      h1, h2, h3, .font-serif { font-family: 'Noto Serif', serif; }
+      .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+      .glass-nav { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+    </style>
+</head>
+<body class="bg-background text-on-background">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-stone-50/80 dark:bg-stone-900/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-serif text-emerald-900 dark:text-emerald-50 tracking-tight">Grounded Sanctuary</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-stone-600 dark:text-stone-400 hover:text-emerald-800 dark:hover:text-emerald-200 transition-colors text-sm font-medium" href="#">Home</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-emerald-800 dark:hover:text-emerald-200 transition-colors text-sm font-medium" href="#">About</a>
+<a class="text-emerald-700 dark:text-emerald-300 font-bold border-b-2 border-emerald-700/30 pb-1 text-sm" href="#">Services</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-emerald-800 dark:hover:text-emerald-200 transition-colors text-sm font-medium" href="#">Resources</a>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-2.5 rounded-full text-sm font-semibold shadow-sm hover:opacity-90 transition-all scale-98 active:opacity-80">
+                Book Consultation
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-20">
+<!-- Hero Section -->
+<header class="max-w-7xl mx-auto px-8 mb-24">
+<div class="max-w-3xl">
+<h1 class="text-5xl md:text-6xl font-bold text-primary mb-6 leading-tight">Comprehensive Care for the Mind and Spirit</h1>
+<p class="text-lg text-on-surface-variant leading-relaxed font-body">
+                    We offer a holistic approach to mental wellness, combining clinical precision with a gentle, supportive environment. Our services are designed to meet you wherever you are on your journey.
+                </p>
+</div>
+</header>
+<!-- Services Grid (Bento Style) -->
+<section class="max-w-7xl mx-auto px-8 mb-32">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Psychiatric Evaluations -->
+<div class="md:col-span-8 bg-surface-container-low rounded-[2rem] p-10 flex flex-col justify-between min-h-[400px] relative overflow-hidden group">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="clinical_notes">clinical_notes</span>
+<h2 class="text-3xl font-bold text-on-surface mb-4">Psychiatric Evaluations</h2>
+<p class="text-on-surface-variant max-w-md leading-relaxed">
+                            A deep-dive assessment into your history, symptoms, and lifestyle to create a foundational understanding of your unique mental health landscape.
+                        </p>
+</div>
+<div class="mt-8 relative z-10">
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 text-sm text-on-surface-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Diagnostic Clarity
+                            </li>
+<li class="flex items-center gap-3 text-sm text-on-surface-variant">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Personalized Care Mapping
+                            </li>
+</ul>
+<button class="text-primary font-semibold flex items-center gap-2 group-hover:gap-3 transition-all">
+                            Learn more <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<!-- Decorative Background Image -->
+<div class="absolute right-0 top-0 h-full w-1/3 opacity-20 hidden lg:block">
+<img class="h-full w-full object-cover" data-alt="close-up of a vintage fountain pen resting on cream textured paper with soft morning shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCS8Reh5eCKQUc524QtGb1fRX30Srgm8SiJp-nRZjVi3otCJRNKBlPkWsSGnWiUjwr13Vo5FyB6oXSrfQ1VMUflnbHDa0G87NfSiosu-gNk7Bw_CJIVcEPwyzwfkUL-rvsR_uOwN3amtFtmqXfJQragKMuaC9_SbKiE_v5KSTbrS-w5DM7kSpfvN-Kn6TNEwLD3Dq0C2_4vK_WJYg2fCl-dVbfU9MuhHj8KDB-17RdP1biZBZ1bJ6-xstRK13arIz2DECEZBMn8DuI"/>
+</div>
+</div>
+<!-- Medication Management -->
+<div class="md:col-span-4 bg-primary-container text-on-primary-container rounded-[2rem] p-10 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-primary-fixed text-4xl mb-6" data-icon="prescriptions">prescriptions</span>
+<h2 class="text-2xl font-bold mb-4">Medication Management</h2>
+<p class="text-on-primary-container/80 text-sm leading-relaxed">
+                            Evidence-based pharmacological support tailored to your biological needs, with a focus on safety and minimal effective dosing.
+                        </p>
+</div>
+<div class="bg-surface-container-lowest/10 p-6 rounded-xl mt-6">
+<p class="text-xs font-medium uppercase tracking-widest opacity-70 mb-2">Focus Areas</p>
+<p class="text-sm italic">Optimizing relief while prioritizing long-term health and clarity.</p>
+</div>
+</div>
+<!-- Therapy -->
+<div class="md:col-span-4 bg-secondary-container rounded-[2rem] p-10 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-secondary text-4xl mb-6" data-icon="psychology_alt">psychology_alt</span>
+<h2 class="text-2xl font-bold text-on-secondary-container mb-4">Integrative Therapy</h2>
+<p class="text-on-secondary-container/80 text-sm leading-relaxed">
+                            A safe space for processing, growth, and developing the tools necessary to navigate life's complexities with resilience.
+                        </p>
+</div>
+<button class="w-full bg-on-secondary-fixed text-on-secondary px-4 py-3 rounded-xl text-sm font-medium mt-8">
+                        Explore Modalities
+                    </button>
+</div>
+<!-- Conditions Treated -->
+<div class="md:col-span-8 bg-surface-container-high rounded-[2rem] p-10">
+<h2 class="text-3xl font-bold text-on-surface mb-8">Conditions We Treat</h2>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-y-6 gap-x-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="air">air</span>
+<span class="text-sm font-medium">Anxiety Disorders</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="cloud">cloud</span>
+<span class="text-sm font-medium">Depression</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="bolt">bolt</span>
+<span class="text-sm font-medium">ADHD &amp; Focus</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="waves">waves</span>
+<span class="text-sm font-medium">Bipolar Disorder</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="nightlight">nightlight</span>
+<span class="text-sm font-medium">PTSD &amp; Trauma</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="bedtime">bedtime</span>
+<span class="text-sm font-medium">Sleep Disorders</span>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-outline-variant/30 flex justify-between items-center">
+<p class="text-sm text-on-surface-variant italic">Don't see your condition listed? Contact us for a brief screening.</p>
+<span class="material-symbols-outlined text-primary cursor-pointer" data-icon="help_outline">help_outline</span>
+</div>
+</div>
+</div>
+</section>
+<!-- What to Expect (Asymmetric Layout) -->
+<section class="bg-surface-container py-32 overflow-hidden">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="relative">
+<div class="aspect-[4/5] rounded-[3rem] overflow-hidden shadow-2xl relative z-10">
+<img class="w-full h-full object-cover" data-alt="serene clinical office with comfortable linen chairs, a large green plant, and soft natural light pouring through sheer curtains" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBETD73WPf649iXz5DWyLgd1c08Bl9is1QQkZPezWv8xK7z7qVARMa2bm_HBR2rqFg2RhwNjsbQmKfuCy2Mv65b8XMJwTGYDS7yZxFyLsyyxZtS1dQIVlYI_1c8CJto0uy1RxEKg2rG9VLxr4w_dTktczN-8l-6xIMrAUljJVPDh3SxbNCn30tiJ6XTSfyEWF4W4-QDIi66a5bRk_WkwtZNc88MHepdl2OgIGicz7f6fLIBUeQ5-Nif1X3V_3lAMbjsCbk5l19xGJQ"/>
+</div>
+<!-- Decorative element -->
+<div class="absolute -bottom-8 -left-8 w-48 h-48 bg-tertiary-fixed rounded-full -z-0 opacity-50 blur-3xl"></div>
+<div class="absolute -top-12 -right-12 w-64 h-64 bg-primary-fixed rounded-full -z-0 opacity-40 blur-3xl"></div>
+</div>
+<div>
+<h2 class="text-4xl font-bold text-primary mb-10">What to Expect</h2>
+<div class="space-y-12">
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center font-serif text-xl font-bold text-primary">1</div>
+<div>
+<h3 class="text-xl font-bold mb-2">The Intake Process</h3>
+<p class="text-on-surface-variant leading-relaxed text-sm">Before we meet, you'll complete a secure HIPAA-compliant digital intake form. This allows our time together to focus on your story rather than paperwork.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center font-serif text-xl font-bold text-primary">2</div>
+<div>
+<h3 class="text-xl font-bold mb-2">Initial Consultation</h3>
+<p class="text-on-surface-variant leading-relaxed text-sm">A 60-90 minute comprehensive session where we explore your history, current challenges, and goals for care in a calm, non-judgmental space.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center font-serif text-xl font-bold text-primary">3</div>
+<div>
+<h3 class="text-xl font-bold mb-2">Collaborative Planning</h3>
+<p class="text-on-surface-variant leading-relaxed text-sm">We conclude by outlining a clear, holistic treatment roadmap—which may include therapy, lifestyle shifts, or medication management.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="max-w-5xl mx-auto px-8 py-32 text-center">
+<h2 class="text-4xl font-bold text-primary mb-6">Begin Your Journey to Clarity</h2>
+<p class="text-lg text-on-surface-variant mb-10 max-w-2xl mx-auto">We are currently accepting new patients for both in-person and telehealth consultations.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-10 py-4 rounded-full text-lg font-semibold shadow-lg hover:shadow-xl transition-all">Schedule First Visit</button>
+<button class="bg-secondary-fixed text-on-secondary-fixed px-10 py-4 rounded-full text-lg font-semibold hover:opacity-90 transition-all">View Insurance Info</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-100 dark:bg-stone-950 w-full rounded-t-[2rem] mt-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="font-serif text-lg text-emerald-800 dark:text-emerald-200 mb-4">Grounded Sanctuary</div>
+<p class="text-stone-500 dark:text-stone-400 text-xs tracking-wide leading-relaxed">
+                    A holistic psychiatric practice dedicated to grounding mental wellness in empathy and clinical excellence.
+                </p>
+</div>
+<div>
+<h4 class="font-serif text-lg text-emerald-900 dark:text-emerald-100 mb-6">Practice</h4>
+<ul class="space-y-3">
+<li><a class="text-stone-500 dark:text-stone-400 text-xs hover:text-emerald-600 transition-colors" href="#">Location</a></li>
+<li><a class="text-stone-500 dark:text-stone-400 text-xs hover:text-emerald-600 transition-colors" href="#">Office Hours</a></li>
+<li><a class="text-stone-500 dark:text-stone-400 text-xs hover:text-emerald-600 transition-colors" href="#">Contact Details</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-serif text-lg text-emerald-900 dark:text-emerald-100 mb-6">Patients</h4>
+<ul class="space-y-3">
+<li><a class="text-stone-500 dark:text-stone-400 text-xs hover:text-emerald-600 transition-colors" href="#">HIPAA Intake</a></li>
+<li><a class="text-stone-500 dark:text-stone-400 text-xs hover:text-emerald-600 transition-colors" href="#">Patient Portal</a></li>
+<li><a class="text-stone-500 dark:text-stone-400 text-xs hover:text-emerald-600 transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-serif text-lg text-emerald-900 dark:text-emerald-100 mb-6">Emergency</h4>
+<div class="bg-white/50 p-4 rounded-xl">
+<p class="text-stone-500 dark:text-stone-400 text-xs font-bold mb-2">988 Crisis Lifeline</p>
+<p class="text-stone-400 text-[10px] leading-tight">If you are experiencing a mental health emergency, please dial 988 or go to the nearest ER.</p>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-12 py-8 border-t border-stone-200 dark:border-stone-800 text-center">
+<p class="text-stone-400 text-[10px] uppercase tracking-[0.2em] font-medium">© 2024 Grounded Sanctuary Psychiatry. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

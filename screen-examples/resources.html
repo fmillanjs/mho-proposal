@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Resources | Grounded Sanctuary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "background": "#fcf9f4",
+              "on-primary-fixed-variant": "#3c4a3c",
+              "error-container": "#ffdad6",
+              "on-background": "#1c1c19",
+              "on-tertiary-fixed-variant": "#683b29",
+              "secondary-fixed-dim": "#e1c1a2",
+              "on-error-container": "#93000a",
+              "surface": "#fcf9f4",
+              "tertiary-fixed": "#ffdbce",
+              "on-tertiary-container": "#fffbff",
+              "on-secondary-container": "#796046",
+              "on-secondary-fixed": "#291805",
+              "error": "#ba1a1a",
+              "tertiary": "#80503c",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-container": "#9c6853",
+              "outline": "#747872",
+              "primary-container": "#697969",
+              "primary-fixed": "#d6e7d4",
+              "surface-variant": "#e5e2dd",
+              "on-surface-variant": "#434842",
+              "on-primary-container": "#f7fff3",
+              "on-secondary": "#ffffff",
+              "on-surface": "#1c1c19",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed": "#111f13",
+              "surface-container-highest": "#e5e2dd",
+              "inverse-primary": "#bacbb8",
+              "on-error": "#ffffff",
+              "on-tertiary-fixed": "#331104",
+              "outline-variant": "#c4c8c0",
+              "inverse-on-surface": "#f3f0eb",
+              "secondary-container": "#ffdcbd",
+              "secondary": "#725a41",
+              "surface-container-low": "#f6f3ee",
+              "primary": "#516051",
+              "primary-fixed-dim": "#bacbb8",
+              "on-primary": "#ffffff",
+              "surface-bright": "#fcf9f4",
+              "surface-container": "#f0ede8",
+              "secondary-fixed": "#ffdcbd",
+              "tertiary-fixed-dim": "#f8b89f",
+              "surface-tint": "#536253",
+              "inverse-surface": "#31302d",
+              "surface-dim": "#dcdad5",
+              "on-secondary-fixed-variant": "#59422b",
+              "surface-container-high": "#ebe8e3"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, .font-serif { font-family: 'Noto Serif', serif; }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-stone-50/80 dark:bg-stone-900/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<span class="text-xl font-serif text-emerald-900 dark:text-emerald-50 tracking-tight">Grounded Sanctuary</span>
+<div class="hidden md:flex items-center space-gap-8 gap-x-8">
+<a class="text-stone-600 dark:text-stone-400 hover:text-emerald-800 dark:hover:text-emerald-200 transition-colors text-sm font-body" href="#">Home</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-emerald-800 dark:hover:text-emerald-200 transition-colors text-sm font-body" href="#">About</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-emerald-800 dark:hover:text-emerald-200 transition-colors text-sm font-body" href="#">Services</a>
+<a class="text-emerald-700 dark:text-emerald-300 font-bold border-b-2 border-emerald-700/30 pb-1 text-sm font-body" href="#">Resources</a>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-2.5 rounded-xl text-sm font-semibold hover:opacity-90 transition-all scale-98 active:opacity-80">
+                Book Consultation
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-20">
+<!-- Hero Section -->
+<header class="max-w-7xl mx-auto px-8 mb-20 text-center">
+<h1 class="text-5xl md:text-6xl font-bold text-on-surface mb-6 leading-tight">Resources &amp; Guidance</h1>
+<p class="text-on-surface-variant max-w-2xl mx-auto text-lg leading-relaxed">
+                Tools, insights, and practical information to support your journey toward mental wellness and clinical clarity.
+            </p>
+</header>
+<!-- Bento Grid: Blog/Articles -->
+<section class="max-w-7xl mx-auto px-8 mb-32">
+<div class="flex items-end justify-between mb-10">
+<div>
+<h2 class="text-3xl font-bold text-primary mb-2">Practice Insights</h2>
+<p class="text-on-surface-variant">Clinical updates and wellness strategies.</p>
+</div>
+<button class="text-primary font-semibold flex items-center gap-2 hover:gap-3 transition-all">
+                    View All Articles <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Large Featured Card -->
+<article class="md:col-span-8 group relative overflow-hidden rounded-xl bg-surface-container-lowest h-[500px] flex flex-col justify-end p-10">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Close up of lush green leaves in a misty forest with soft natural sunlight filtering through the canopy" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDDIWTMglsofuxwmbymeo-PYag3IgbfucSq9obUOkuB6BrMz-iWrQ_Ead7PoYkPywi2Fk8BnUC5eV50NXrJLgdBHZeQyK2xO0ghECRW9SXLuI8_6IuJ6BesmgEDjQseEnJ6umcGxZPKXs1b9lJR2wofUG2fr0E4bDmNU8L5pJ0OZhQp9CoCG3I1u_Nm8zY9vVqaZX7tL8pifB51UkhQgaTLz4vmvQBsgdXVkkgxF8dR52vDkm2Je8DZhvH2rWFkQ3JdjmWJZ-rjfe0')">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 via-on-background/20 to-transparent"></div>
+<div class="relative z-10 text-white">
+<span class="bg-secondary-container/20 backdrop-blur-md text-secondary-container px-3 py-1 rounded-full text-xs font-bold uppercase tracking-widest mb-4 inline-block">Wellness Tip</span>
+<h3 class="text-3xl font-bold mb-4 leading-tight">Understanding Somatic Grounding in Daily Life</h3>
+<p class="text-stone-200 line-clamp-2 max-w-xl mb-6">Explore the neurological benefits of reconnecting with your physical environment to manage acute anxiety and stress responses.</p>
+<div class="flex items-center gap-4">
+<span class="text-sm opacity-80">8 min read</span>
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span class="text-sm opacity-80">By Dr. Elena Vance</span>
+</div>
+</div>
+</article>
+<!-- Small Vertical Card -->
+<article class="md:col-span-4 bg-primary text-on-primary rounded-xl p-8 flex flex-col justify-between">
+<div>
+<span class="bg-white/10 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest mb-6 inline-block">Update</span>
+<h3 class="text-2xl font-bold mb-4 leading-snug">New Virtual Group Sessions Starting Fall 2024</h3>
+<p class="text-primary-fixed-dim/80 text-sm leading-relaxed mb-8">Join our guided mindfulness circles from the comfort of your sanctuary. Limited slots available for new participants.</p>
+</div>
+<a class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-white text-primary" href="#">
+<span class="material-symbols-outlined">north_east</span>
+</a>
+</article>
+<!-- Side-by-Side Grid Cards -->
+<article class="md:col-span-4 bg-surface-container-high rounded-xl p-8 hover:bg-surface-container-highest transition-colors flex flex-col group">
+<div class="w-full h-48 rounded-lg mb-6 overflow-hidden">
+<img alt="" class="w-full h-full object-cover transition-transform group-hover:scale-110" data-alt="A peaceful room with a yoga mat, a singing bowl, and soft warm lighting hitting a textured wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEumqANaL7tbitn_fIoSTv14zYpEzy4h6yU6_yMXccrjlmdb2q5XimjX5T3-ujFpi3b-GtRkUo27AbHfE5-mR_ZGh6bclx4-EK-uH-YoCp-IM9hj-HGyvsDF4MgdWLXtWJNN2OnaO6aLJMTdh-2EHvHHUz0J-T1F5yopRFBTLCVhAUw4cJP_KUEdKibFWLrxzdACsSdALeubtf7tk5SPzRaVrBVyXWHHC4GLcOPuOqkIBGqv76HQPI7_F8ZyCEhf8w68aGrscG2HM"/>
+</div>
+<h3 class="text-xl font-bold mb-3 text-on-surface">The Science of Sleep Hygiene</h3>
+<p class="text-on-surface-variant text-sm mb-6 flex-grow">Practical steps to optimize your circadian rhythm and improve cognitive recovery during rest.</p>
+<span class="text-xs font-bold text-primary flex items-center gap-2">Read Article <span class="material-symbols-outlined text-sm">trending_flat</span></span>
+</article>
+<article class="md:col-span-4 bg-surface-container-high rounded-xl p-8 hover:bg-surface-container-highest transition-colors flex flex-col group">
+<div class="w-full h-48 rounded-lg mb-6 overflow-hidden">
+<img alt="" class="w-full h-full object-cover transition-transform group-hover:scale-110" data-alt="Person meditating in a quiet room with a window view of soft trees and morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRMkh9wc1Kt4t51sGV1kaDHJ-wNL-h-KpN8vcCPgn_0y62LfOay40ElPuJAr78o1HCZzJCj6KYTlpTrsML6VCrBcPwwfunFf4h7SxAP0wp5Jqv0EZkGskdwcuAnV7Q45S8EmUYz0JidIpiaCHIROyIAXfl4DG7ZATMfX-1UW96uGSifqclZ2bg_y7S6_PLf1Ty6mUQ1hN8Pt8y6FU833SczlVZcjozuj2obEbnauTn6AnzCbgRg3mki4nXXecly97S4t2ZoK-wHBU"/>
+</div>
+<h3 class="text-xl font-bold mb-3 text-on-surface">Managing Digital Fatigue</h3>
+<p class="text-on-surface-variant text-sm mb-6 flex-grow">How to set healthy boundaries with technology in an increasingly connected clinical world.</p>
+<span class="text-xs font-bold text-primary flex items-center gap-2">Read Article <span class="material-symbols-outlined text-sm">trending_flat</span></span>
+</article>
+<article class="md:col-span-4 bg-secondary-container/30 border border-secondary-container/20 rounded-xl p-8 flex flex-col justify-center items-center text-center">
+<span class="material-symbols-outlined text-4xl text-secondary mb-4">auto_stories</span>
+<h3 class="text-xl font-bold mb-2 text-on-secondary-container">Newsletter</h3>
+<p class="text-sm text-on-secondary-container/70 mb-6">Monthly wisdom delivered to your inbox.</p>
+<div class="w-full flex flex-col gap-3">
+<input class="w-full bg-white border-none rounded-lg text-sm px-4 py-3 focus:ring-2 focus:ring-secondary/40" placeholder="Email Address" type="email"/>
+<button class="bg-secondary text-on-secondary px-6 py-3 rounded-lg text-sm font-bold w-full">Subscribe</button>
+</div>
+</article>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="bg-surface-container-low py-32 rounded-[3rem]">
+<div class="max-w-4xl mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold mb-4">Common Inquiries</h2>
+<p class="text-on-surface-variant">Everything you need to know about starting your care at Grounded Sanctuary.</p>
+</div>
+<div class="space-y-4">
+<!-- FAQ Item 1 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm">
+<div class="flex items-center justify-between p-6 cursor-pointer hover:bg-surface-container transition-colors">
+<span class="font-bold text-lg">Do you accept insurance?</span>
+<span class="material-symbols-outlined text-primary group-hover:rotate-180 transition-transform">expand_more</span>
+</div>
+<div class="px-6 pb-6 text-on-surface-variant leading-relaxed text-sm">
+                            We are currently in-network with Blue Cross Blue Shield, Aetna, and UnitedHealthcare. For all other providers, we can provide a "superbill" for out-of-network reimbursement. We recommend checking your specific plan benefits for mental health coverage prior to your first appointment.
+                        </div>
+</div>
+<!-- FAQ Item 2 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm">
+<div class="flex items-center justify-between p-6 cursor-pointer hover:bg-surface-container transition-colors">
+<span class="font-bold text-lg">What are your session rates?</span>
+<span class="material-symbols-outlined text-primary group-hover:rotate-180 transition-transform">expand_more</span>
+</div>
+<div class="px-6 pb-6 text-on-surface-variant leading-relaxed text-sm">
+                            Initial comprehensive psychiatric evaluations (60-90 minutes) are $350. Follow-up medication management and brief psychotherapy sessions (25-30 minutes) are $175. We offer a sliding scale for those demonstrating financial hardship on a case-by-case basis.
+                        </div>
+</div>
+<!-- FAQ Item 3 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm">
+<div class="flex items-center justify-between p-6 cursor-pointer hover:bg-surface-container transition-colors">
+<span class="font-bold text-lg">Virtual vs. In-Person Care</span>
+<span class="material-symbols-outlined text-primary group-hover:rotate-180 transition-transform">expand_more</span>
+</div>
+<div class="px-6 pb-6 text-on-surface-variant leading-relaxed text-sm">
+                            We believe in the flexibility of modern care. Most medication management can be handled via our HIPAA-secure telehealth platform. However, for certain controlled substance prescriptions and initial evaluations, we may request an in-person visit at our sanctuary office to ensure clinical excellence.
+                        </div>
+</div>
+<!-- FAQ Item 4 -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm">
+<div class="flex items-center justify-between p-6 cursor-pointer hover:bg-surface-container transition-colors">
+<span class="font-bold text-lg">How quickly can I be seen?</span>
+<span class="material-symbols-outlined text-primary group-hover:rotate-180 transition-transform">expand_more</span>
+</div>
+<div class="px-6 pb-6 text-on-surface-variant leading-relaxed text-sm">
+                            We typically have availability for new patient evaluations within 7-14 business days. Crisis appointments are prioritized and can often be accommodated within 24-48 hours for existing patients.
+                        </div>
+</div>
+</div>
+<div class="mt-16 bg-primary-container text-on-primary-container p-8 rounded-2xl flex flex-col md:flex-row items-center justify-between gap-6">
+<div>
+<h4 class="text-xl font-bold mb-1">Still have questions?</h4>
+<p class="opacity-80 text-sm">Our care coordinator is ready to help you navigate your first steps.</p>
+</div>
+<button class="bg-white text-primary px-8 py-3 rounded-xl font-bold text-sm whitespace-nowrap">
+                        Contact Office
+                    </button>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="max-w-7xl mx-auto px-8 mt-32">
+<div class="relative rounded-[2rem] overflow-hidden bg-primary px-12 py-24 text-center">
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0); background-size: 40px 40px;"></div>
+<h2 class="text-4xl md:text-5xl font-bold text-on-primary mb-6 max-w-2xl mx-auto leading-tight">Ready to begin your transition to a more grounded life?</h2>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-secondary text-on-secondary px-10 py-4 rounded-xl font-bold text-lg hover:opacity-90 transition-opacity">Schedule Consultation</button>
+<button class="border border-white/30 text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-white/10 transition-colors">Download Patient Portal App</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-100 dark:bg-stone-950 w-full rounded-t-[2rem] mt-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 max-w-7xl mx-auto">
+<div class="md:col-span-1">
+<span class="font-serif text-lg text-emerald-800 dark:text-emerald-200 mb-6 block">Grounded Sanctuary</span>
+<p class="text-stone-500 dark:text-stone-400 text-xs tracking-wide leading-loose">
+                    Clinical excellence meet soulful wellness. A private psychiatry practice dedicated to the holistic mental health of our community.
+                </p>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-serif text-lg text-emerald-900 dark:text-emerald-100 mb-2">Practice</h4>
+<a class="text-stone-500 dark:text-stone-400 text-xs tracking-wide hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors" href="#">Contact Details</a>
+<a class="text-stone-500 dark:text-stone-400 text-xs tracking-wide hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors" href="#">Office Hours</a>
+<a class="text-stone-500 dark:text-stone-400 text-xs tracking-wide hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors" href="#">Location</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-serif text-lg text-emerald-900 dark:text-emerald-100 mb-2">Resources</h4>
+<a class="text-stone-500 dark:text-stone-400 text-xs tracking-wide hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors" href="#">HIPAA Intake</a>
+<a class="text-emerald-700 dark:text-emerald-300 underline underline-offset-4 text-xs tracking-wide" href="#">Resources Center</a>
+<a class="text-stone-500 dark:text-stone-400 text-xs tracking-wide hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors" href="#">988 Crisis Lifeline</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-serif text-lg text-emerald-900 dark:text-emerald-100 mb-2">Social</h4>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-stone-500 cursor-pointer hover:text-emerald-600">public</span>
+<span class="material-symbols-outlined text-stone-500 cursor-pointer hover:text-emerald-600">potted_plant</span>
+<span class="material-symbols-outlined text-stone-500 cursor-pointer hover:text-emerald-600">shield_moon</span>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-12 py-8 border-t border-stone-200 dark:border-stone-800 text-center">
+<p class="text-stone-500 dark:text-stone-400 text-[10px] tracking-widest uppercase">© 2024 Grounded Sanctuary Psychiatry. All rights reserved.</p>
+</div>
+</footer>
+</body></html>

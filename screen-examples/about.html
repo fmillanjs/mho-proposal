@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Manrope:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "background": "#fcf9f4",
+              "on-primary-fixed-variant": "#3c4a3c",
+              "error-container": "#ffdad6",
+              "on-background": "#1c1c19",
+              "on-tertiary-fixed-variant": "#683b29",
+              "secondary-fixed-dim": "#e1c1a2",
+              "on-error-container": "#93000a",
+              "surface": "#fcf9f4",
+              "tertiary-fixed": "#ffdbce",
+              "on-tertiary-container": "#fffbff",
+              "on-secondary-container": "#796046",
+              "on-secondary-fixed": "#291805",
+              "error": "#ba1a1a",
+              "tertiary": "#80503c",
+              "surface-container-lowest": "#ffffff",
+              "tertiary-container": "#9c6853",
+              "outline": "#747872",
+              "primary-container": "#697969",
+              "primary-fixed": "#d6e7d4",
+              "surface-variant": "#e5e2dd",
+              "on-surface-variant": "#434842",
+              "on-primary-container": "#f7fff3",
+              "on-secondary": "#ffffff",
+              "on-surface": "#1c1c19",
+              "on-tertiary": "#ffffff",
+              "on-primary-fixed": "#111f13",
+              "surface-container-highest": "#e5e2dd",
+              "inverse-primary": "#bacbb8",
+              "on-error": "#ffffff",
+              "on-tertiary-fixed": "#331104",
+              "outline-variant": "#c4c8c0",
+              "inverse-on-surface": "#f3f0eb",
+              "secondary-container": "#ffdcbd",
+              "secondary": "#725a41",
+              "surface-container-low": "#f6f3ee",
+              "primary": "#516051",
+              "primary-fixed-dim": "#bacbb8",
+              "on-primary": "#ffffff",
+              "surface-bright": "#fcf9f4",
+              "surface-container": "#f0ede8",
+              "secondary-fixed": "#ffdcbd",
+              "tertiary-fixed-dim": "#f8b89f",
+              "surface-tint": "#536253",
+              "inverse-surface": "#31302d",
+              "surface-dim": "#dcdad5",
+              "on-secondary-fixed-variant": "#59422b",
+              "surface-container-high": "#ebe8e3"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #fcf9f4; color: #1c1c19; }
+        .font-serif { font-family: 'Noto Serif', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .asymmetric-card { border-radius: 1rem 1rem 1rem 0; }
+        .glass-nav { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+    </style>
+</head>
+<body class="bg-background text-on-background selection:bg-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-stone-50/80 dark:bg-stone-900/80 backdrop-blur-md">
+<div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<div class="text-xl font-serif text-emerald-900 dark:text-emerald-50 tracking-tight">Grounded Sanctuary</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-stone-600 dark:text-stone-400 hover:text-emerald-800 dark:hover:text-emerald-200 transition-colors body-sm" href="#">Home</a>
+<a class="text-emerald-700 dark:text-emerald-300 font-bold border-b-2 border-emerald-700/30 pb-1 body-sm" href="#">About</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-emerald-800 dark:hover:text-emerald-200 transition-colors body-sm" href="#">Services</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-emerald-800 dark:hover:text-emerald-200 transition-colors body-sm" href="#">Resources</a>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary px-6 py-2.5 rounded-xl font-medium transition-transform active:scale-95 shadow-sm">
+                    Book Consultation
+                </button>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main class="pt-32">
+<!-- Hero Section: Identity & Soft Introduction -->
+<section class="max-w-7xl mx-auto px-8 mb-32">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div class="space-y-8">
+<span class="text-primary font-semibold tracking-widest uppercase text-xs">A Human Approach to Healing</span>
+<h1 class="text-5xl md:text-6xl font-serif text-on-background leading-tight">Finding Your Roots in a Restless World.</h1>
+<p class="text-lg text-on-surface-variant leading-relaxed max-w-xl">
+                        At Grounded Sanctuary, we believe psychiatry should feel less like a clinical transaction and more like a return to oneself. Our space is built on the pillars of empathy, evidence, and environmental calm.
+                    </p>
+</div>
+<div class="relative">
+<div class="absolute -inset-4 bg-secondary-container/30 rounded-full blur-3xl"></div>
+<img class="relative w-full h-[500px] object-cover rounded-xl shadow-lg" data-alt="Interior of a modern therapist office with soft linen seating, large potted plants, and warm natural sunlight streaming through a window" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnV7t8ZDOeCDtpWakRlNNqUMNVgywhZGeTAQP8NR33ohUeegDif3y-earJ2v9UGRnTQPjBjAQUk25RL8_oVusof_Hsuw6osElQhh-LfOzsG9GFTe-Hun2WvzWXoMPBkZbg1mlYQ4oa6m9gSZEWd3EFz7za6cf9XZVF-iM83LTYSUQrWTrPbomfaXlwIMNnXLdzp9U3Oy2QJ628vUNQR9Nm49l2bNE25C8zz0yFMzstJKxMv2SaqDVPLlc0dBPijnrKxxTpxXzmT1E"/>
+</div>
+</div>
+</section>
+<!-- Mission & Vision: Bento Layout -->
+<section class="bg-surface-container py-32 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="text-4xl font-serif mb-4">Our Mission &amp; Vision</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">We are redefining the psychiatric experience by prioritizing the intersection of clinical excellence and soulful care.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Mission Card -->
+<div class="md:col-span-2 bg-surface-container-lowest p-12 rounded-xl border border-outline-variant/10 shadow-sm flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-tertiary-container text-4xl mb-6">psychology</span>
+<h3 class="text-3xl font-serif mb-6">The Restorative Path</h3>
+<p class="text-on-surface-variant leading-relaxed text-lg">
+                                Our mission is to provide a sanctuary where mental health is treated with the same reverence as physical health. We move beyond symptoms to see the whole person, integrating modern medicine with holistic wellness practices.
+                            </p>
+</div>
+<div class="mt-12 flex gap-4 overflow-hidden">
+<img class="w-1/3 h-32 object-cover rounded-lg" data-alt="Close up of hands holding a warm cup of herbal tea in a serene morning setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWd6fJvVrj4y_eJLUJvbMtQoBAa5Liznvw2rPQHiKvv_Jv9pg2cbAxJGLbArWly3ixYEvGyR1ffDNAUpqEwtphL5pkezgm0Z3emy8ApRVqfDHuNmovxZWve17yfLsgGmaGfh8OplSBGDYrU1Lrqqax525d157T5Y-OObwVfXeZzMC2hn0fWCkbICnE68S0XIOuX3Ldcy_4Y6I-AQAiSPZmr1A-ShRBugsfLzjqYJOBstOR6GNh9_ATmFS4Jx3YmBcf6MM8sf2OrV4"/>
+<img class="w-2/3 h-32 object-cover rounded-lg" data-alt="Person meditating in a sunlit room with soft shadows of leaves on the wall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeKup3zuOvUjUw_ewSOFoHLaMqmJkszKPVlanQmbKaanwZKt9JXteSvzB_2KZ_ZQSjV70_LGE-9aXbackIJ584C11bGK56jp8DSWIr-u4O73CnPhVDFRChw7mi_l8WZfLXVttiHD_fpmBd2idMd74kqr6pVYOtBqbTe8K7aRTnk384juITVWFtc1I5t4n1iLf6HOLciXGO8vUYP7mzxOa_c8YxygcC-7FCr9nZD_jcmYvumt9sq7Ip9MRXTJ3Os6Ga1cXxHqKyIYM"/>
+</div>
+</div>
+<!-- Vision Card -->
+<div class="bg-primary text-on-primary p-12 rounded-xl flex flex-col justify-between relative overflow-hidden">
+<div class="relative z-10">
+<h3 class="text-2xl font-serif mb-6">Our Vision</h3>
+<p class="opacity-90 leading-relaxed">
+                                A world where seeking mental health support is as natural and restorative as a walk through a quiet forest. We envision a healthcare system built on transparency, safety, and deep human connection.
+                            </p>
+</div>
+<div class="absolute -bottom-10 -right-10 opacity-20">
+<span class="material-symbols-outlined text-[12rem]">eco</span>
+</div>
+</div>
+<!-- Value Item 1 -->
+<div class="bg-surface-container-low p-8 rounded-xl hover:bg-surface-container-lowest transition-colors group">
+<h4 class="font-serif text-xl mb-3 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">auto_awesome</span>
+                            Radical Empathy
+                        </h4>
+<p class="text-sm text-on-surface-variant">We listen not just to diagnose, but to understand the lived experience behind every story.</p>
+</div>
+<!-- Value Item 2 -->
+<div class="bg-surface-container-low p-8 rounded-xl hover:bg-surface-container-lowest transition-colors group">
+<h4 class="font-serif text-xl mb-3 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">balance</span>
+                            Evidence Based
+                        </h4>
+<p class="text-sm text-on-surface-variant">Compassion is grounded in clinical rigor and the latest psychiatric research.</p>
+</div>
+<!-- Value Item 3 -->
+<div class="bg-surface-container-low p-8 rounded-xl hover:bg-surface-container-lowest transition-colors group">
+<h4 class="font-serif text-xl mb-3 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary group-hover:scale-110 transition-transform">filter_vintage</span>
+                            Nature Integrated
+                        </h4>
+<p class="text-sm text-on-surface-variant">Our environments and treatment plans respect the biological rhythm of the natural world.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Meet the Team: Asymmetric Layout -->
+<section class="max-w-7xl mx-auto px-8 py-32">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+<div class="max-w-xl">
+<h2 class="text-4xl font-serif mb-6">Guided by Experts, Led by Heart.</h2>
+<p class="text-on-surface-variant">Meet the clinicians who call Grounded Sanctuary home. Each practitioner is selected for their exceptional credentials and their commitment to compassionate care.</p>
+</div>
+<div class="flex gap-2">
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">west</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">east</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Provider 1 -->
+<div class="group">
+<div class="relative mb-6 overflow-hidden asymmetric-card">
+<img class="w-full h-[450px] object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Professional portrait of a female psychiatrist in a warm-toned office, wearing a soft cream sweater, smiling warmly" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf0Ts9kw-FOKfM9VLIg-7-PBhFjLJ71772oIOUThwcMpFcRsxxtg39tq5w_Ey7ZSzwCEQzEd-Sv5rQQ-Ne7bAqDgf2F9x850SyAG9l_mlnwXPDOS2D4CzDDTL5xXqpPVpKAiz-mHOmZNUV3M_v5s3YQDrgapIiIV1ZfNQx2_lkjnByufm9MfXKfswgBxXUdJZYwrp2UrBxqPO680odrM5ZJ4gmZL3HbQtbddaXFlbUD7vzFMxiu30FVj3nveTdHC7CMtFqEcczng4"/>
+<div class="absolute bottom-4 left-4 bg-surface-container-lowest/90 backdrop-blur-md px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-widest text-primary">Founding Partner</div>
+</div>
+<h3 class="text-2xl font-serif">Dr. Elena Thorne, MD</h3>
+<p class="text-primary font-medium mb-4">Adult &amp; Holistic Psychiatry</p>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Specializing in anxiety and burnout, Dr. Thorne integrates nutritional psychiatry with traditional psychotherapy to restore balance.</p>
+<a class="text-sm font-semibold border-b-2 border-secondary-container pb-1 hover:text-secondary transition-colors inline-block" href="#">View Full Bio</a>
+</div>
+<!-- Provider 2 -->
+<div class="group mt-12 md:mt-0">
+<div class="relative mb-6 overflow-hidden asymmetric-card">
+<img class="w-full h-[450px] object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Professional portrait of a male psychiatrist with glasses, leaning against a bookshelf, soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAw4ABZlb8mhBb2YOZWZ539VSwkjrTArDz1PmVY3hcCsmE81lmg0Rck-mfYTlq72Ehg8FesnTiRtO4eijdr4TrL2IZXWLIveNiyVwOuOv0WX0aZf_Vc65uMvnT_1y5f-4k6Onsnp4NDAfL7x8oeEw2k-3zkAbm9j_ljoYYE6TIdjQ-_ROfG2Nf_xahw-MMw4bP9D_28iHo7sM7-zDvPmxHcyUw7WrLo3mjijH1zTJf24Kbys2pDA0Bjr6IiRKVzCMxPQKVvGDxlJCU"/>
+<div class="absolute bottom-4 left-4 bg-surface-container-lowest/90 backdrop-blur-md px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-widest text-primary">Senior Clinician</div>
+</div>
+<h3 class="text-2xl font-serif">Julian Aris, PMHNP</h3>
+<p class="text-primary font-medium mb-4">Adolescent Care &amp; ADHD</p>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Julian focuses on neurodiversity-affirming care, helping young adults navigate life's transitions with confidence and clarity.</p>
+<a class="text-sm font-semibold border-b-2 border-secondary-container pb-1 hover:text-secondary transition-colors inline-block" href="#">View Full Bio</a>
+</div>
+<!-- Provider 3 -->
+<div class="group mt-12 lg:mt-0">
+<div class="relative mb-6 overflow-hidden asymmetric-card">
+<img class="w-full h-[450px] object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Female therapist sitting on a velvet chair in a serene library setting, looking thoughtfully at the camera" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgxExAraTSlrcHvq7OIZHMM-gxMBXb97QrFy3DAHjx31hJx75UG7YCNhGS9DaV29dJ5zWTOdgUCMpU-Xc7l2o__crCseCWhVxd1Tevp1XuM63-cwnmqC7UTZ0UpB6Tpu1eB1hnPXDDEezrU9dReLo0RG1N32hPxBY0u2Wy1Avp8Cudv5Ip_xybEtXdqFJZ2jCkQQej4gJh-3-_JvyrIU4S_jKtHqbG4lXPLP8_3jUN47-HrV45bs5CCsZr0tZceMt7QBdC8kJPg3s"/>
+<div class="absolute bottom-4 left-4 bg-surface-container-lowest/90 backdrop-blur-md px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-widest text-primary">Director of Wellness</div>
+</div>
+<h3 class="text-2xl font-serif">Sarah Jenlow, LCSW</h3>
+<p class="text-primary font-medium mb-4">Somatic Therapy &amp; Trauma</p>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Sarah's work bridges the gap between the mind and body, using somatic experiencing to help patients heal from deep-seated trauma.</p>
+<a class="text-sm font-semibold border-b-2 border-secondary-container pb-1 hover:text-secondary transition-colors inline-block" href="#">View Full Bio</a>
+</div>
+</div>
+</section>
+<!-- The Space: Immersive Gallery -->
+<section class="bg-surface-container-low py-32">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-4 space-y-6">
+<h2 class="text-4xl font-serif">A Space Designed for Stillness.</h2>
+<p class="text-on-surface-variant">We believe your environment is the first step in your treatment. Our office uses tactile materials, intentional lighting, and acoustic softening to create immediate relief upon entry.</p>
+<div class="pt-8 grid grid-cols-2 gap-4">
+<div class="text-center p-4 bg-surface-container-lowest rounded-xl">
+<span class="block text-2xl font-serif text-primary">12</span>
+<span class="text-xs uppercase tracking-widest text-on-surface-variant">Therapy Suites</span>
+</div>
+<div class="text-center p-4 bg-surface-container-lowest rounded-xl">
+<span class="block text-2xl font-serif text-primary">2</span>
+<span class="text-xs uppercase tracking-widest text-on-surface-variant">Outdoor Patios</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-8 grid grid-cols-2 gap-4">
+<img class="w-full h-80 object-cover rounded-xl" data-alt="Light-filled waiting area with minimalist wooden furniture and a large olive tree" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmfvruaLKHKZ-PKHrrDRMCuOUF5jaiwUUq-8n_Wd0YrlZ-pIOC3UW5kbQaMFxt84NK9WZTt-Msihrwfgadiqcb_aLaE9s3pIXeJPdDNtqbt3tIduv0WdqeAAwCItlngPOCw6Zr0RCq7qUWUWpei8hJAdG8Uh5iIQFKb0SMCWxziqSJzuvuF3J8VNk2Tved30Aq6co84Nw1tilmnHrYW2_MFET8G0XBK-486Has5KrNVyCnWiGfZMLpPYyUge-Kvc53BQlY5-6nXg4"/>
+<img class="w-full h-80 object-cover rounded-xl mt-12" data-alt="Detailed shot of natural stone textures and soft linen curtains in a clinical exam room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDp70J6p9Xxm46-eh_RDED6CrkoRobiR60N-2XM1kIsDbLjsnMiO_PqB2sqZVHPYLHD8FxE3Km5D-rzTSmt22iIjnzyChjs2SRt7Eynq_cdO6Am3qOuBM0vM7aCLntn7G9N--5F-wgmjMTZuXWiNsTIHCPKTgBQzBbR06Zsn8R30c5jA7cULQhKAuRQ4cHpjV3Te_68zN_xXvIvwQDR1iQaif5QKSj1pZUhxwvUiRk1CrbzBDKphVRtF8ueiAa3Gs7izf5xQvZWhHo"/>
+<img class="w-full h-80 object-cover rounded-xl -mt-12" data-alt="Cozy library area with floor to ceiling books and a deep leather armchair for quiet reflection" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARJheqPD166wCK79oo1Rt7UtiuDSdmNG4aOlJAD3Dxhj7DIHQyJZcQhs-rBQrb_-jHwLHL_mzU_tZ_ux9cGWe2szQRB3N58sqT8cF4XxKcva57w2DdbHdTVC4j7_tl2Aoqus1FM078q2ZA14eXV1J2sjbtEWR-8SqeIOyzcbV459yRF-X428Zc7GRDamyZYalFL5dIWCJXqhm8891pFdl-Gug3H9uRIXuZH3l7RbdXu4fYNEnHMHCh-qWaC_x6sWGzM7_r_sGsTss"/>
+<img class="w-full h-80 object-cover rounded-xl" data-alt="Zen garden view from a large floor-to-ceiling glass window in a psychiatric consultation room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf4Xt-DX3Xf8uQ7GjEps_o99tDWYFRBXdsJGyJ3W0AkwAW94bc42qs95CEQIGxrqZKxi2zdrb9MwJkPDFBpLXhvj7-C_gK0wX94ZCih8PF2vIztAGu59VHvXlwYjE0QXAOgCtvZC1-6UHKaWV6Qz1HFUqt5_plJhr-8SYokyhDRsGVAuqHRygf7tf--NXdPLUKKaUvQtuSTiWu43jbc7y77m0w1NKxyU8IMIhKQOc4VPf26A3hVRMnjUQ-0s1KMbonafRTbePIkJA"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-32 text-center max-w-4xl mx-auto px-8">
+<h2 class="text-4xl font-serif mb-8">Begin Your Journey to Higher Ground.</h2>
+<p class="text-lg text-on-surface-variant mb-12 leading-relaxed">Whether you're looking for support for yourself or a loved one, our doors are open. We offer in-person consultations in our serene Portland office and telehealth for all Oregon residents.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-medium shadow-lg hover:shadow-xl transition-all">Schedule an Intake</button>
+<button class="bg-surface-container-high text-primary px-10 py-4 rounded-full font-medium hover:bg-surface-variant transition-colors">Our Office Location</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-100 dark:bg-stone-950 w-full rounded-t-[2rem] mt-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 max-w-7xl mx-auto">
+<div class="space-y-6">
+<div class="font-serif text-lg text-emerald-800 dark:text-emerald-200">Grounded Sanctuary</div>
+<p class="text-xs text-stone-500 tracking-wide leading-relaxed">Providing empathetic, evidence-based psychiatric care in a restorative clinical environment.</p>
+</div>
+<div class="space-y-4">
+<h4 class="font-serif text-lg text-emerald-900 dark:text-emerald-100">Contact Details</h4>
+<ul class="text-xs space-y-2 text-stone-500">
+<li>hello@groundedsanctuary.com</li>
+<li>(503) 555-0123</li>
+<li class="hover:text-emerald-600 cursor-pointer transition-colors">HIPAA Intake</li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-serif text-lg text-emerald-900 dark:text-emerald-100">Location</h4>
+<ul class="text-xs space-y-2 text-stone-500">
+<li>123 Serenity Way, Suite 400</li>
+<li>Portland, Oregon 97201</li>
+<li class="hover:text-emerald-600 cursor-pointer transition-colors">Office Hours</li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-serif text-lg text-emerald-900 dark:text-emerald-100">Crisis Support</h4>
+<div class="p-4 bg-tertiary-fixed text-on-tertiary-fixed-variant rounded-lg">
+<p class="text-[10px] font-bold uppercase tracking-tighter mb-1">Emergency Help</p>
+<p class="text-sm font-bold">Call or Text 988</p>
+<p class="text-[10px] opacity-80 mt-1">Available 24/7 Nationwide</p>
+</div>
+</div>
+</div>
+<div class="border-t border-outline-variant/10 max-w-7xl mx-auto py-8 px-12 text-center md:text-left">
+<p class="text-xs text-stone-500">© 2024 Grounded Sanctuary Psychiatry. All rights reserved.</p>
+</div>
+</footer>
+</body></html>
