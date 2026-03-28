@@ -25,12 +25,12 @@
 
 ### Home Page
 
-- [ ] **HOME-01**: Hero section with headline, tagline, and dual CTA buttons
-- [ ] **HOME-02**: Hero image with decorative blur element
-- [ ] **HOME-03**: Philosophy section with quote, feature cards, and "Sanctuary Promise" block
+- [x] **HOME-01**: Hero section with headline, tagline, and dual CTA buttons
+- [x] **HOME-02**: Hero image with decorative blur element
+- [x] **HOME-03**: Philosophy section with quote, feature cards, and "Sanctuary Promise" block
 - [ ] **HOME-04**: Services bento grid with 4 service cards (varying sizes)
 - [ ] **HOME-05**: Testimonials section with 3 patient quotes
-- [ ] **HOME-06**: All sections match screen-examples/home.html layout and styling
+- [x] **HOME-06**: All sections match screen-examples/home.html layout and styling
 
 ### About Page
 
@@ -64,9 +64,9 @@
 - [x] **DESIGN-01**: Warm cream background (#fcf9f4) applied globally
 - [x] **DESIGN-02**: Earthy color palette (sage green primary, warm brown secondary, clay tertiary) — no purple
 - [x] **DESIGN-03**: Typography hierarchy (Noto Serif for headlines, Manrope for body)
-- [ ] **DESIGN-04**: Responsive design works on mobile, tablet, and desktop
-- [ ] **DESIGN-05**: Smooth page transitions and hover effects
-- [ ] **DESIGN-06**: Placeholder images from external URLs (Google hosted images from examples)
+- [x] **DESIGN-04**: Responsive design works on mobile, tablet, and desktop
+- [x] **DESIGN-05**: Smooth page transitions and hover effects
+- [x] **DESIGN-06**: Placeholder images from external URLs (Google hosted images from examples)
 
 ## v2 Requirements
 
@@ -105,12 +105,12 @@
 | NAV-04 | Phase 2 | Complete |
 | NAV-05 | Phase 2 | Complete |
 | NAV-06 | Phase 2 | Complete |
-| HOME-01 | Phase 3 | Pending |
-| HOME-02 | Phase 3 | Pending |
-| HOME-03 | Phase 3 | Pending |
+| HOME-01 | Phase 3 | Complete |
+| HOME-02 | Phase 3 | Complete |
+| HOME-03 | Phase 3 | Complete |
 | HOME-04 | Phase 3 | Pending |
 | HOME-05 | Phase 3 | Pending |
-| HOME-06 | Phase 3 | Pending |
+| HOME-06 | Phase 3 | Complete |
 | ABOUT-01 | Phase 4 | Pending |
 | ABOUT-02 | Phase 4 | Pending |
 | ABOUT-03 | Phase 4 | Pending |
@@ -129,9 +129,9 @@
 | DESIGN-01 | Phase 1 | Complete |
 | DESIGN-02 | Phase 1 | Complete |
 | DESIGN-03 | Phase 1 | Complete |
-| DESIGN-04 | Phase 3 | Pending |
-| DESIGN-05 | Phase 3 | Pending |
-| DESIGN-06 | Phase 3 | Pending |
+| DESIGN-04 | Phase 3 | Complete |
+| DESIGN-05 | Phase 3 | Complete |
+| DESIGN-06 | Phase 3 | Complete |
 
 **Coverage:**
 - v1 requirements: 34 total

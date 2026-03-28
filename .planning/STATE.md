@@ -2,15 +2,15 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: verifying
-stopped_at: Completed 02-navigation-shell-02-01-PLAN.md
-last_updated: "2026-03-28T14:11:42.313Z"
+status: executing
+stopped_at: Completed 03-home-page-03-01-PLAN.md
+last_updated: "2026-03-28T14:38:48.536Z"
 last_activity: 2026-03-28
 progress:
   total_phases: 5
   completed_phases: 2
-  total_plans: 2
-  completed_plans: 2
+  total_plans: 4
+  completed_plans: 3
   percent: 0
 ---
 
@@ -21,13 +21,13 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-28)
 
 **Core value:** A polished, live demo that proves we can deliver exactly what the client described — warm, calming, professional, and conversion-ready.
-**Current focus:** Phase 02 — navigation-shell
+**Current focus:** Phase 03 — home-page
 
 ## Current Position
 
-Phase: 3
-Plan: Not started
-Status: Phase complete — ready for verification
+Phase: 03 (home-page) — EXECUTING
+Plan: 2 of 2
+Status: Ready to execute
 Last activity: 2026-03-28
 
 Progress: [░░░░░░░░░░] 0%
@@ -54,6 +54,7 @@ Progress: [░░░░░░░░░░] 0%
 *Updated after each plan completion*
 | Phase 01-foundation P01 | 4 | 2 tasks | 7 files |
 | Phase 02-navigation-shell P01 | 8 | 2 tasks | 8 files |
+| Phase 03-home-page P01 | 8 | 2 tasks | 1 files |
 
 ## Accumulated Context
 
@@ -72,6 +73,8 @@ Recent decisions affecting current work:
 - [Phase 02-navigation-shell]: Glass nav uses exact rgba value bg-[rgba(252,249,244,0.8)] to match screen-examples, not stone-50/80 Tailwind shorthand
 - [Phase 02-navigation-shell]: Footer is a server component — no interactivity needed, zero client JS cost
 - [Phase 02-navigation-shell]: Active link detection: pathname === '/' for Home, pathname.startsWith(href) for other routes
+- [Phase 03-home-page]: next/image with unoptimized prop for Google-hosted external URLs — avoids domain allowlist requirement
+- [Phase 03-home-page]: text-base used instead of text-md — Tailwind v4 has no text-md utility
 
 ### Pending Todos
 
@@ -83,6 +86,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-28T14:09:08.436Z
-Stopped at: Completed 02-navigation-shell-02-01-PLAN.md
+Last session: 2026-03-28T14:38:48.533Z
+Stopped at: Completed 03-home-page-03-01-PLAN.md
 Resume file: None
