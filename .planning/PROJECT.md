@@ -24,13 +24,12 @@ A polished, live demo that proves we can deliver exactly what the client describ
 - "Book Consultation" CTA links to Contact page — Phase 2
 - 4-column footer (branding, contact, hours, location) — Phase 2
 - Mobile hamburger menu with active page indicator — Phase 2
+- Home page: hero, philosophy, services bento grid, testimonials — Phase 3
+- About page: mission/vision bento, team gallery, office space gallery — Phase 4
+- Services page: bento grid (4 offerings), what-to-expect steps — Phase 4
 
 ### Active
 
-- [ ] Convert 5 existing HTML screen-examples into Next.js pages
-- [ ] Home page with strong first impression and clear messaging
-- [ ] About page with mission, vision, and provider story
-- [ ] Services page with clear breakdown of offerings
 - [ ] Contact page with intake/inquiry form (visual only, no backend)
 - [ ] Resources page with FAQ and blog placeholder
 - [ ] Shared navigation and footer across all pages
@@ -94,4 +93,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-03-28 after Phase 2 completion*
+*Last updated: 2026-03-28 after Phase 4 completion*
